@@ -1,0 +1,93 @@
+school_id,school,sector,control,level,state,location,group,names_in_source_files,first_year,last_year,years_reported
+1,Augustana College,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,AUGUSTANA COLLEGE,2012,2025,14
+2,Aurora University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,AURORA UNIVERSITY,2012,2025,14
+3,Barat College of DePaul University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,BARAT COLLEGE | BARAT COLLEGE OF DEPAUL UNIVERSITY,2012,2015,4
+4,Benedictine University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,BENEDICTINE UNIVERSITY | ILLINOIS BENEDICTINE COLLEGE,2012,2025,14
+5,Black Hawk College,Public,Public,2-year,IL,Illinois,Illinois public,BLACK HAWK COLLEGE | BLACK HAWK COLLEGE QUAD-CITIES,2012,2014,3
+6,Blackburn College,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,BLACKBURN COLLEGE,2013,2024,7
+7,Bradley University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,BRADLEY UNIVERSITY,2012,2025,14
+8,Carl Sandburg College,Public,Public,2-year,IL,Illinois,Illinois public,CARL SANDBURG COLLEGE,2013,2024,2
+9,Chicago State University,Public,Public,4-year / graduate,IL,Illinois,Illinois public,CHICAGO STATE UNIVERSITY,2012,2025,14
+10,City Colleges of Chicago,Public,Public,2-year,IL,Illinois,Illinois public,CITY COLLEGE OF CHICAGO-HAROLD WASHINGTON | CITY COLLEGE OF CHICAGO-RICHARD J DALEY COLLEGE | CITY COLLEGE OF CHICAGO-TRUMAN COLLEGE | CITY COLLEGE OF CHICAGO-WRIGHT COLLEGE | CITY COLLEGES OF CHICAGO,2012,2023,5
+11,College of DuPage,Public,Public,2-year,IL,Illinois,Illinois public,COLLEGE OF DU PAGE,2012,2017,6
+12,College of Lake County,Public,Public,2-year,IL,Illinois,Illinois public,COLLEGE OF LAKE COUNTY,2012,2018,4
+13,Columbia College Chicago,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,COLUMBIA COLLEGE | COLUMBIA COLLEGE CHICAGO,2012,2021,10
+14,Concordia University Chicago,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,CONCORDIA UNIVERSITY,2014,2025,12
+15,Danville Area Community College,Public,Public,2-year,IL,Illinois,Illinois public,DANVILLE AREA COMMUNITY COLLEGE,2012,2012,1
+16,DePaul University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,DE PAUL UNIVERSITY | DEPAUL UNIVERSITY,2012,2025,14
+17,DeVry University,Private,Private for-profit,4-year / graduate,IL,Illinois,Illinois private,DEVRY INSTITUTE OF TECHNOLOGY | DEVRY UNIVERSITY | DEVRY UNIVERSITY AT ADDIS,2012,2025,14
+18,Dominican University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,DOMINCAN UNIVERSITY | DOMINICAN UNIVERSITY,2012,2025,14
+19,Eastern Illinois University,Public,Public,4-year / graduate,IL,Illinois,Illinois public,EASTERN ILLINOIS UNIVERSI | EASTERN ILLINOIS UNIVERSITY,2012,2025,14
+20,Elgin Community College,Public,Public,2-year,IL,Illinois,Illinois public,ELGIN COMMUNITY COLLEGE,2012,2014,2
+21,Elmhurst University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,ELMHURST COLLEGE,2012,2025,14
+22,Eureka College,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,EUREKA COLLEGE,2012,2025,5
+23,Governors State University,Public,Public,4-year / graduate,IL,Illinois,Illinois public,GOVERNORS STATE UNIVERSIT | GOVERNORS STATE UNIVERSITY,2012,2025,14
+24,Greenville University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,GREENVILLE COLLEGE,2012,2022,11
+25,Harper College,Public,Public,2-year,IL,Illinois,Illinois public,WILLIAM RAINEY HARPER COLLEGE,2012,2014,2
+26,Illinois Central College,Public,Public,2-year,IL,Illinois,Illinois public,ILLINOIS CENTRAL COLLEGE,2012,2017,6
+27,Illinois College,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,ILLINOIS COLLEGE,2012,2025,14
+28,Illinois Institute of Technology,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,ILLINOIS INSTITUTE OF TEC | ILLINOIS INSTITUTE OF TECHNOLOGY,2012,2025,13
+29,Illinois State University,Public,Public,4-year / graduate,IL,Illinois,Illinois public,ILLINOIS STATE UNIVERSITY,2012,2025,14
+30,Illinois Wesleyan University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,ILLINOIS WESLEYAN UNIVERS | ILLINOIS WESLEYAN UNIVERSITY,2012,2025,14
+31,Indiana University Bloomington,Public,Public,4-year / graduate,IN,Outside Illinois,Outside Illinois,INDIANA UNIVERSITY AT BLO,2020,2025,6
+32,John Marshall Law School,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,JOHN MARSHALL LAW SCHOOL,2012,2020,5
+33,Judson University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,JUDSON COLLEGE,2012,2025,14
+34,Keller Graduate School of Management (DeVry),Private,Private for-profit,4-year / graduate,IL,Illinois,Illinois private,KELLER GRADUATE SCHOOL OF | KELLER GRADUATE SCHOOL OF MANAGEMENT/DEVRY UNIV | KELLER GRADUATE SCHOOL OF MGMT/DEVRY UNIV,2012,2025,14
+35,Kendall College,Private,Private for-profit,4-year / graduate,IL,Illinois,Illinois private,KENDALL COLLEGE,2018,2019,2
+36,Lake Forest College,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,LAKE FOREST COLLEGE,2012,2025,14
+37,Lake Land College,Public,Public,2-year,IL,Illinois,Illinois public,LAKE LAND COLLEGE,2012,2013,2
+38,Lewis University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,LEWIS UNIVERSITY,2012,2025,14
+39,Lewis and Clark Community College,Public,Public,2-year,IL,Illinois,Illinois public,LEWIS AND CLARK COMMUNITY COLLEGE,2017,2017,1
+40,Lincoln Christian University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,LINCOLN CHRISTIAN COLL | LINCOLN CHRISTIAN COLLEGE AND SEMINARY,2012,2013,2
+41,Lincoln Land Community College,Public,Public,2-year,IL,Illinois,Illinois public,LINCOLN LAND COMMUNITY CO | LINCOLN LAND COMMUNITY COLLEGE,2012,2015,4
+42,Loyola University Chicago,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,LOYOLA UNIVERSITY CHICAGO | LOYOLA UNIVERSITY OF CHICAGO,2012,2025,14
+43,MacCormac College,Private,Private nonprofit,2-year,IL,Illinois,Illinois private,MACCORMAC COLLEGE,2017,2020,4
+44,MacMurray College,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,MACMURRAY COLLEGE,2013,2023,8
+45,Marquette University,Private,Private nonprofit,4-year / graduate,WI,Outside Illinois,Outside Illinois,MARQUETTE UNIVERSITY,2020,2025,6
+46,McHenry County College,Public,Public,2-year,IL,Illinois,Illinois public,MCHENRY COUNTY COLLEGE,2018,2020,2
+47,McKendree University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,MCKENDREE COLLEGE,2012,2025,14
+48,Michigan State University,Public,Public,4-year / graduate,MI,Outside Illinois,Outside Illinois,MICHIGAN STATE UNIVERSITY,2020,2025,6
+49,Midstate College,Private,Private for-profit,2-year,IL,Illinois,Illinois private,MIDSTATE COLLEGE,2012,2012,1
+50,Millikin University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,MILLIKIN UNIVERSITY,2012,2025,14
+51,Monmouth College,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,MONMOUTH COLLEGE,2012,2025,13
+52,Moody Bible Institute,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,MOODY BIBLE INSTITUTE,2012,2014,3
+53,Moraine Valley Community College,Public,Public,2-year,IL,Illinois,Illinois public,MORAINE VALLEY COMMUNITY | MORAINE VALLEY COMMUNITY COLLEGE,2012,2023,8
+54,North Central College,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,NORTH CENTRAL COLLEGE,2012,2025,14
+55,North Park University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,NORTH PARK UNIVERSITY,2012,2025,14
+56,Northeastern Illinois University,Public,Public,4-year / graduate,IL,Illinois,Illinois public,NORTHEASTERN ILLINOIS UNI | NORTHEASTERN ILLINOIS UNIVERSITY,2012,2025,14
+57,Northern Baptist Theological Seminary,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,NORTHERN BAPTIST THEOLOGICAL SEMINARY,2012,2012,1
+58,Northern Illinois University,Public,Public,4-year / graduate,IL,Illinois,Illinois public,NORTHERN ILLINOIS UNIVERS | NORTHERN ILLINOIS UNIVERSITY,2012,2025,14
+59,Northwestern University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,NORTHWESTERN UNIVERSITY,2012,2025,14
+60,Oakton Community College,Public,Public,2-year,IL,Illinois,Illinois public,OAKTON COMMUNITY COLLEGE,2013,2020,8
+61,Olivet Nazarene University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,OLIVET NAZARENE UNIVERSIT | OLIVET NAZARENE UNIVERSITY,2012,2025,14
+62,Parkland College,Public,Public,2-year,IL,Illinois,Illinois public,PARKLAND COLLEGE,2012,2015,3
+63,Purdue University (main campus),Public,Public,4-year / graduate,IN,Outside Illinois,Outside Illinois,PURDUE UNIVERSITY MAIN CA,2020,2025,6
+64,Quincy University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,QUINCY COLLEGE | QUINCY UNIVERSITY,2012,2025,14
+65,Robert Morris University Illinois,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,ROBERT MORRIS COLLEGE,2012,2025,14
+66,Rockford University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,ROCKFORD COLLEGE | ROCKFORD UNIVERSITY,2012,2025,14
+67,Roosevelt University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,ROOSEVELT UNIVERSITY,2012,2025,14
+68,Saint Louis University (main campus),Private,Private nonprofit,4-year / graduate,MO,Outside Illinois,Outside Illinois,SAINT LOUIS UNIVERSITY MA,2020,2025,6
+69,Saint Xavier University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,SAINT XAVIER COLLEGE | SAINT XAVIER UNIVERSITY,2012,2025,14
+70,Shimer College,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,SHIMER COLLEGE,2019,2020,2
+71,Southern Illinois University Carbondale,Public,Public,4-year / graduate,IL,Illinois,Illinois public,SIU-CARBONDALE | SOUTHERN ILL UNIV - CARB,2012,2025,14
+72,Southern Illinois University Edwardsville,Public,Public,4-year / graduate,IL,Illinois,Illinois public,SIU-EDWARDSVILLE | SOUTHERN ILL UNIV - ED'VILLE,2012,2025,14
+73,Southwestern Illinois College,Public,Public,2-year,IL,Illinois,Illinois public,SOUTHEWESTERN ILLINOIS CO,2013,2013,1
+74,Trinity Christian College,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,TRINITY CHRISTIAN COLLEGE,2012,2025,14
+75,Trinity International University,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,TRINITY COLLEGE | TRINITY INTERNATIONAL UNIVERSITY,2012,2025,14
+76,Triton College,Public,Public,2-year,IL,Illinois,Illinois public,TRITON COLLEGE,2012,2024,6
+77,University of Chicago,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,UNIVERSITY OF CHICAGO,2012,2025,14
+78,University of Illinois Chicago,Public,Public,4-year / graduate,IL,Illinois,Illinois public,U OF I - CHICAGO | UNIVERSITY OF ILL-CHICAGO,2012,2025,14
+79,University of Illinois Springfield,Public,Public,4-year / graduate,IL,Illinois,Illinois public,UNIVERSITY OF ILLINOIS AT | UNIVERSITY OF ILLINOIS SPRINGFIELD,2012,2025,14
+80,University of Illinois Urbana-Champaign,Public,Public,4-year / graduate,IL,Illinois,Illinois public,UNIVERSITY OF ILL-URBANA | UNIVERSITY OF ILLINOIS URBANA CAMPUS,2012,2025,14
+81,University of Iowa,Public,Public,4-year / graduate,IA,Outside Illinois,Outside Illinois,UNIVERSITY OF IOWA,2020,2025,6
+82,University of Michigan-Ann Arbor,Public,Public,4-year / graduate,MI,Outside Illinois,Outside Illinois,UNIVERSITY OF MICHIGAN-AN,2020,2023,4
+83,University of Missouri-Columbia,Public,Public,4-year / graduate,MO,Outside Illinois,Outside Illinois,UNIVERSITY OF MISSOURI-CO,2020,2025,6
+84,University of Missouri-St. Louis,Public,Public,4-year / graduate,MO,Outside Illinois,Outside Illinois,UNIVERSITY OF MISSOURI-SA,2020,2025,6
+85,University of Notre Dame,Private,Private nonprofit,4-year / graduate,IN,Outside Illinois,Outside Illinois,UNIVERSITY OF NOTRE DAME,2020,2025,6
+86,University of St. Francis,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,COLLEGE OF SAINT FRANCIS | SAINT FRANCIS UNIVERSITY | UNIVERSITY OF ST FRANCIS,2012,2025,14
+87,University of Wisconsin-M (Madison or Milwaukee),Public,Public,4-year / graduate,WI,Outside Illinois,Outside Illinois,UNIVERSITY OF WISCONSIN-M,2020,2025,6
+88,Washington University in St. Louis,Private,Private nonprofit,4-year / graduate,MO,Outside Illinois,Outside Illinois,WASHINGTON UNIVERSITY IN,2020,2025,5
+89,Webster University,Private,Private nonprofit,4-year / graduate,MO,Outside Illinois,Outside Illinois,WEBSTER UNIVERSITY,2020,2024,4
+90,Western Illinois University,Public,Public,4-year / graduate,IL,Illinois,Illinois public,WESTERN ILLINOIS UNIVERSI | WESTERN ILLINOIS UNIVERSITY,2012,2025,14
+91,Western Michigan University,Public,Public,4-year / graduate,MI,Outside Illinois,Outside Illinois,WESTERN MICHIGAN UNIVERSI,2020,2025,5
+92,Wheaton College,Private,Private nonprofit,4-year / graduate,IL,Illinois,Illinois private,WHEATON COLLEGE,2012,2025,8

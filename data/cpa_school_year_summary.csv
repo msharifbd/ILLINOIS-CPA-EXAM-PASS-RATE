@@ -1,0 +1,844 @@
+year,school_id,school,location,state,group,sector,control,level,aud_taken,aud_passed,aud_pass_rate,bec_taken,bec_passed,bec_pass_rate,far_taken,far_passed,far_pass_rate,reg_taken,reg_passed,reg_pass_rate,bar_taken,bar_passed,bar_pass_rate,isc_taken,isc_passed,isc_pass_rate,tcp_taken,tcp_passed,tcp_pass_rate,overall_taken,overall_passed,overall_failed,overall_pass_rate,core_taken,core_passed,core_pass_rate,small_sample
+2012,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,6,0.6,16,7,0.4375,14,6,0.4286,13,5,0.3846,,,,,,,,,,53,24,29,0.4528,37,17,0.4595,False
+2012,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,6,0.4,14,1,0.0714,13,4,0.3077,14,4,0.2857,,,,,,,,,,56,15,41,0.2679,42,14,0.3333,False
+2012,3,Barat College of DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,2,0,0.0,,,,,,,,,,,,,2,0,2,0.0,2,0,0.0,True
+2012,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,27,14,0.5185,21,12,0.5714,30,11,0.3667,20,9,0.45,,,,,,,,,,98,46,52,0.4694,77,34,0.4416,False
+2012,5,Black Hawk College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,1,0,0.0,1,0,0.0,,,,,,,,,,3,0,3,0.0,3,0,0.0,True
+2012,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,40,26,0.65,32,24,0.75,43,27,0.6279,44,25,0.5682,,,,,,,,,,159,102,57,0.6415,127,78,0.6142,False
+2012,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,16,2,0.125,14,3,0.2143,13,4,0.3077,19,3,0.1579,,,,,,,,,,62,12,50,0.1935,48,9,0.1875,False
+2012,10,City Colleges of Chicago,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,,,,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2012,11,College of DuPage,Illinois,IL,Illinois public,Public,Public,2-year,,,,1,0,0.0,1,1,1.0,,,,,,,,,,,,,2,1,1,0.5,1,1,1.0,True
+2012,12,College of Lake County,Illinois,IL,Illinois public,Public,Public,2-year,,,,,,,,,,1,1,1.0,,,,,,,,,,1,1,0,1.0,1,1,1.0,True
+2012,13,Columbia College Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,2,1,0.5,4,1,0.25,3,0,0.0,,,,,,,,,,12,4,8,0.3333,10,3,0.3,False
+2012,15,Danville Area Community College,Illinois,IL,Illinois public,Public,Public,2-year,,,,,,,1,1,1.0,,,,,,,,,,,,,1,1,0,1.0,1,1,1.0,True
+2012,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,337,151,0.4481,283,151,0.5336,300,119,0.3967,327,156,0.4771,,,,,,,,,,1247,577,670,0.4627,964,426,0.4419,False
+2012,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,5,2,0.4,3,1,0.3333,5,1,0.2,5,1,0.2,,,,,,,,,,18,5,13,0.2778,15,4,0.2667,False
+2012,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,5,0.3333,14,5,0.3571,17,4,0.2353,16,6,0.375,,,,,,,,,,62,20,42,0.3226,48,15,0.3125,False
+2012,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,51,23,0.451,43,23,0.5349,33,17,0.5152,50,22,0.44,,,,,,,,,,177,85,92,0.4802,134,62,0.4627,False
+2012,20,Elgin Community College,Illinois,IL,Illinois public,Public,Public,2-year,3,0,0.0,2,0,0.0,1,0,0.0,2,0,0.0,,,,,,,,,,8,0,8,0.0,6,0,0.0,True
+2012,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,29,13,0.4483,26,16,0.6154,25,8,0.32,25,13,0.52,,,,,,,,,,105,50,55,0.4762,79,34,0.4304,False
+2012,22,Eureka College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,4,1,0.25,2,1,0.5,4,1,0.25,,,,,,,,,,11,4,7,0.3636,7,3,0.4286,False
+2012,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,26,9,0.3462,18,5,0.2778,17,7,0.4118,18,4,0.2222,,,,,,,,,,79,25,54,0.3165,61,20,0.3279,False
+2012,24,Greenville University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0,,,,,,,,,,7,0,7,0.0,5,0,0.0,True
+2012,25,Harper College,Illinois,IL,Illinois public,Public,Public,2-year,3,0,0.0,2,0,0.0,1,0,0.0,3,0,0.0,,,,,,,,,,9,0,9,0.0,7,0,0.0,True
+2012,26,Illinois Central College,Illinois,IL,Illinois public,Public,Public,2-year,,,,1,0,0.0,,,,,,,,,,,,,,,,1,0,1,0.0,0,0,,True
+2012,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,4,0.5,7,5,0.7143,8,5,0.625,7,5,0.7143,,,,,,,,,,30,19,11,0.6333,23,14,0.6087,False
+2012,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,4,2,0.5,7,4,0.5714,2,2,1.0,,,,,,,,,,16,10,6,0.625,12,8,0.6667,False
+2012,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,137,79,0.5766,110,74,0.6727,123,77,0.626,145,75,0.5172,,,,,,,,,,515,305,210,0.5922,405,231,0.5704,False
+2012,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,57,24,0.4211,41,27,0.6585,51,21,0.4118,64,27,0.4219,,,,,,,,,,213,99,114,0.4648,172,72,0.4186,False
+2012,32,John Marshall Law School,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,1,1,1.0,,,,1,1,1.0,,,,,,,,,,3,3,0,1.0,2,2,1.0,True
+2012,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,3,3,1.0,2,1,0.5,2,1,0.5,,,,,,,,,,12,8,4,0.6667,9,5,0.5556,False
+2012,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,44,11,0.25,39,12,0.3077,29,10,0.3448,33,10,0.303,,,,,,,,,,145,43,102,0.2966,106,31,0.2925,False
+2012,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,2,2,1.0,3,3,1.0,4,3,0.75,,,,,,,,,,12,10,2,0.8333,10,8,0.8,False
+2012,37,Lake Land College,Illinois,IL,Illinois public,Public,Public,2-year,,,,1,0,0.0,,,,,,,,,,,,,,,,1,0,1,0.0,0,0,,True
+2012,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,5,0.3571,9,4,0.4444,14,5,0.3571,6,5,0.8333,,,,,,,,,,43,19,24,0.4419,34,15,0.4412,False
+2012,40,Lincoln Christian University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,0,0.0,1,0,0.0,1,0,0.0,,,,,,,,,,3,0,3,0.0,2,0,0.0,True
+2012,41,Lincoln Land Community College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,1,1,1.0,,,,,,,,,,,,,2,1,1,0.5,2,1,0.5,True
+2012,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,124,64,0.5161,107,63,0.5888,135,70,0.5185,132,65,0.4924,,,,,,,,,,498,262,236,0.5261,391,199,0.509,False
+2012,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,4,2,0.5,4,3,0.75,3,2,0.6667,,,,,,,,,,14,9,5,0.6429,10,7,0.7,False
+2012,49,Midstate College,Illinois,IL,Illinois private,Private,Private for-profit,2-year,,,,,,,1,0,0.0,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2012,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,12,6,0.5,11,5,0.4545,9,4,0.4444,12,4,0.3333,,,,,,,,,,44,19,25,0.4318,33,14,0.4242,False
+2012,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,1,0.1667,2,1,0.5,6,1,0.1667,6,2,0.3333,,,,,,,,,,20,5,15,0.25,18,4,0.2222,False
+2012,52,Moody Bible Institute,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,1,1,1.0,,,,,,,,,,,,,1,1,0,1.0,1,1,1.0,True
+2012,53,Moraine Valley Community College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,,,,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2012,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,29,13,0.4483,19,11,0.5789,22,12,0.5455,27,10,0.3704,,,,,,,,,,97,46,51,0.4742,78,35,0.4487,False
+2012,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,2,0.2857,2,1,0.5,3,2,0.6667,8,4,0.5,,,,,,,,,,20,9,11,0.45,18,8,0.4444,False
+2012,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,53,18,0.3396,36,15,0.4167,43,17,0.3953,42,20,0.4762,,,,,,,,,,174,70,104,0.4023,138,55,0.3986,False
+2012,57,Northern Baptist Theological Seminary,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,1,1,1.0,1,1,1.0,,,,,,,,,,3,3,0,1.0,3,3,1.0,True
+2012,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,247,134,0.5425,179,113,0.6313,218,110,0.5046,230,119,0.5174,,,,,,,,,,874,476,398,0.5446,695,363,0.5223,False
+2012,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,9,4,0.4444,4,4,1.0,8,5,0.625,2,2,1.0,,,,,,,,,,23,15,8,0.6522,19,11,0.5789,False
+2012,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,12,6,0.5,7,4,0.5714,11,4,0.3636,13,7,0.5385,,,,,,,,,,43,21,22,0.4884,36,17,0.4722,False
+2012,62,Parkland College,Illinois,IL,Illinois public,Public,Public,2-year,,,,1,0,0.0,,,,1,0,0.0,,,,,,,,,,2,0,2,0.0,1,0,0.0,True
+2012,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,0,0.0,9,3,0.3333,8,1,0.125,7,3,0.4286,,,,,,,,,,28,7,21,0.25,19,4,0.2105,False
+2012,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,3,0.2,15,3,0.2,13,2,0.1538,16,5,0.3125,,,,,,,,,,59,13,46,0.2203,44,10,0.2273,False
+2012,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,4,0.5714,2,2,1.0,10,4,0.4,5,3,0.6,,,,,,,,,,24,13,11,0.5417,22,11,0.5,False
+2012,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,40,15,0.375,39,17,0.4359,35,11,0.3143,40,13,0.325,,,,,,,,,,154,56,98,0.3636,115,39,0.3391,False
+2012,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,5,0.3333,9,4,0.4444,14,7,0.5,10,7,0.7,,,,,,,,,,48,23,25,0.4792,39,19,0.4872,False
+2012,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,78,26,0.3333,52,27,0.5192,44,24,0.5455,63,23,0.3651,,,,,,,,,,237,100,137,0.4219,185,73,0.3946,False
+2012,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,46,20,0.4348,35,21,0.6,39,17,0.4359,39,23,0.5897,,,,,,,,,,159,81,78,0.5094,124,60,0.4839,False
+2012,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,12,6,0.5,6,4,0.6667,12,8,0.6667,7,3,0.4286,,,,,,,,,,37,21,16,0.5676,31,17,0.5484,False
+2012,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,3,1.0,2,2,1.0,2,2,1.0,5,0,0.0,,,,,,,,,,12,7,5,0.5833,10,5,0.5,False
+2012,76,Triton College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,1,0,0.0,1,1,1.0,,,,,,,,,,3,1,2,0.3333,3,1,0.3333,True
+2012,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,21,11,0.5238,11,10,0.9091,18,12,0.6667,14,7,0.5,,,,,,,,,,64,40,24,0.625,53,30,0.566,False
+2012,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,252,123,0.4881,183,102,0.5574,221,109,0.4932,222,107,0.482,,,,,,,,,,878,441,437,0.5023,695,339,0.4878,False
+2012,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,26,9,0.3462,25,11,0.44,26,9,0.3462,25,11,0.44,,,,,,,,,,102,40,62,0.3922,77,29,0.3766,False
+2012,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,478,267,0.5586,375,277,0.7387,441,237,0.5374,434,241,0.5553,,,,,,,,,,1728,1022,706,0.5914,1353,745,0.5506,False
+2012,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,1,0.3333,3,3,1.0,5,2,0.4,6,2,0.3333,,,,,,,,,,17,8,9,0.4706,14,5,0.3571,False
+2012,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,23,8,0.3478,14,10,0.7143,17,9,0.5294,26,11,0.4231,,,,,,,,,,80,38,42,0.475,66,28,0.4242,False
+2012,92,Wheaton College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,3,0.75,3,0,0.0,5,3,0.6,2,1,0.5,,,,,,,,,,14,7,7,0.5,11,7,0.6364,False
+2013,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,7,0.4375,15,7,0.4667,9,4,0.4444,18,7,0.3889,,,,,,,,,,58,25,33,0.431,43,18,0.4186,False
+2013,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,18,9,0.5,27,10,0.3704,16,4,0.25,14,5,0.3571,,,,,,,,,,75,28,47,0.3733,48,18,0.375,False
+2013,3,Barat College of DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,1,0,0.0,,,,,,,,,,,,,3,0,3,0.0,2,0,0.0,True
+2013,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,24,12,0.5,25,17,0.68,34,11,0.3235,28,15,0.5357,,,,,,,,,,111,55,56,0.4955,86,38,0.4419,False
+2013,5,Black Hawk College,Illinois,IL,Illinois public,Public,Public,2-year,2,0,0.0,,,,2,0,0.0,2,1,0.5,,,,,,,,,,6,1,5,0.1667,6,1,0.1667,True
+2013,6,Blackburn College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,2,1,0.5,2,2,1.0,2,2,1.0,,,,,,,,,,9,7,2,0.7778,7,6,0.8571,True
+2013,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,46,29,0.6304,34,24,0.7059,48,30,0.625,40,26,0.65,,,,,,,,,,168,109,59,0.6488,134,85,0.6343,False
+2013,8,Carl Sandburg College,Illinois,IL,Illinois public,Public,Public,2-year,,,,,,,,,,1,0,0.0,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2013,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,25,5,0.2,14,6,0.4286,13,4,0.3077,18,4,0.2222,,,,,,,,,,70,19,51,0.2714,56,13,0.2321,False
+2013,10,City Colleges of Chicago,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,1,0,0.0,1,0,0.0,2,0,0.0,,,,,,,,,,5,0,5,0.0,4,0,0.0,True
+2013,11,College of DuPage,Illinois,IL,Illinois public,Public,Public,2-year,5,1,0.2,3,2,0.6667,3,1,0.3333,6,2,0.3333,,,,,,,,,,17,6,11,0.3529,14,4,0.2857,False
+2013,12,College of Lake County,Illinois,IL,Illinois public,Public,Public,2-year,4,3,0.75,1,0,0.0,1,1,1.0,1,0,0.0,,,,,,,,,,7,4,3,0.5714,6,4,0.6667,True
+2013,13,Columbia College Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,2,0.3333,6,3,0.5,7,3,0.4286,10,5,0.5,,,,,,,,,,29,13,16,0.4483,23,10,0.4348,False
+2013,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,319,129,0.4044,259,135,0.5212,302,123,0.4073,271,122,0.4502,,,,,,,,,,1151,509,642,0.4422,892,374,0.4193,False
+2013,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,4,0,0.0,3,2,0.6667,6,1,0.1667,3,0,0.0,,,,,,,,,,16,3,13,0.1875,13,1,0.0769,False
+2013,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,21,7,0.3333,13,5,0.3846,20,8,0.4,9,3,0.3333,,,,,,,,,,63,23,40,0.3651,50,18,0.36,False
+2013,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,65,26,0.4,51,20,0.3922,49,21,0.4286,53,24,0.4528,,,,,,,,,,218,91,127,0.4174,167,71,0.4251,False
+2013,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,27,11,0.4074,28,11,0.3929,37,15,0.4054,25,12,0.48,,,,,,,,,,117,49,68,0.4188,89,38,0.427,False
+2013,22,Eureka College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,2,0,0.0,2,1,0.5,2,0,0.0,,,,,,,,,,8,2,6,0.25,6,2,0.3333,True
+2013,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,8,1,0.125,6,2,0.3333,11,3,0.2727,10,3,0.3,,,,,,,,,,35,9,26,0.2571,29,7,0.2414,False
+2013,24,Greenville University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,0,0.0,2,1,0.5,2,0,0.0,1,1,1.0,,,,,,,,,,7,2,5,0.2857,5,1,0.2,True
+2013,26,Illinois Central College,Illinois,IL,Illinois public,Public,Public,2-year,2,1,0.5,2,1,0.5,2,1,0.5,,,,,,,,,,,,,6,3,3,0.5,4,2,0.5,True
+2013,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,1,0.1429,1,1,1.0,7,2,0.2857,3,2,0.6667,,,,,,,,,,18,6,12,0.3333,17,5,0.2941,False
+2013,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,2,0.3333,8,5,0.625,2,2,1.0,5,3,0.6,,,,,,,,,,21,12,9,0.5714,13,7,0.5385,False
+2013,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,152,90,0.5921,129,78,0.6047,129,61,0.4729,135,69,0.5111,,,,,,,,,,545,298,247,0.5468,416,220,0.5288,False
+2013,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,57,23,0.4035,36,22,0.6111,57,24,0.4211,52,27,0.5192,,,,,,,,,,202,96,106,0.4752,166,74,0.4458,False
+2013,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,1,1,1.0,3,2,0.6667,,,,,,,,,,5,4,1,0.8,5,4,0.8,True
+2013,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,27,4,0.1481,29,6,0.2069,22,6,0.2727,34,9,0.2647,,,,,,,,,,112,25,87,0.2232,83,19,0.2289,False
+2013,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,2,0.5,5,3,0.6,7,3,0.4286,2,1,0.5,,,,,,,,,,18,9,9,0.5,13,6,0.4615,False
+2013,37,Lake Land College,Illinois,IL,Illinois public,Public,Public,2-year,,,,1,0,0.0,,,,1,0,0.0,,,,,,,,,,2,0,2,0.0,1,0,0.0,True
+2013,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,21,5,0.2381,17,5,0.2941,16,10,0.625,17,6,0.3529,,,,,,,,,,71,26,45,0.3662,54,21,0.3889,False
+2013,40,Lincoln Christian University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,1,0,0.0,1,0,0.0,,,,,,,,,,2,0,2,0.0,2,0,0.0,True
+2013,41,Lincoln Land Community College,Illinois,IL,Illinois public,Public,Public,2-year,2,1,0.5,,,,1,0,0.0,,,,,,,,,,,,,3,1,2,0.3333,3,1,0.3333,True
+2013,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,135,60,0.4444,107,69,0.6449,115,61,0.5304,106,57,0.5377,,,,,,,,,,463,247,216,0.5335,356,178,0.5,False
+2013,44,MacMurray College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,1,0,0.0,3,1,0.3333,2,1,0.5,,,,,,,,,,8,3,5,0.375,7,3,0.4286,True
+2013,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,1,0.2,4,1,0.25,7,1,0.1429,5,1,0.2,,,,,,,,,,21,4,17,0.1905,17,3,0.1765,False
+2013,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,11,7,0.6364,12,6,0.5,12,7,0.5833,13,7,0.5385,,,,,,,,,,48,27,21,0.5625,36,21,0.5833,False
+2013,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,4,0.6667,5,3,0.6,6,3,0.5,4,2,0.5,,,,,,,,,,21,12,9,0.5714,16,9,0.5625,False
+2013,52,Moody Bible Institute,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,1,1.0,1,0,0.0,,,,,,,,,,,,,2,1,1,0.5,1,0,0.0,True
+2013,53,Moraine Valley Community College,Illinois,IL,Illinois public,Public,Public,2-year,2,1,0.5,3,1,0.3333,3,0,0.0,2,1,0.5,,,,,,,,,,10,3,7,0.3,7,2,0.2857,False
+2013,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,41,13,0.3171,30,17,0.5667,28,13,0.4643,29,14,0.4828,,,,,,,,,,128,57,71,0.4453,98,40,0.4082,False
+2013,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,3,0.3,9,4,0.4444,7,3,0.4286,5,3,0.6,,,,,,,,,,31,13,18,0.4194,22,9,0.4091,False
+2013,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,61,15,0.2459,43,21,0.4884,49,15,0.3061,48,16,0.3333,,,,,,,,,,201,67,134,0.3333,158,46,0.2911,False
+2013,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,219,94,0.4292,165,95,0.5758,186,93,0.5,190,111,0.5842,,,,,,,,,,760,393,367,0.5171,595,298,0.5008,False
+2013,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,7,0.5,8,5,0.625,8,5,0.625,10,7,0.7,,,,,,,,,,40,24,16,0.6,32,19,0.5938,False
+2013,60,Oakton Community College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,,,,1,0,0.0,,,,,,,,,,2,0,2,0.0,2,0,0.0,True
+2013,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,0,0.0,6,4,0.6667,6,3,0.5,9,3,0.3333,,,,,,,,,,29,10,19,0.3448,23,6,0.2609,False
+2013,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,2,0.3333,4,1,0.25,6,3,0.5,1,1,1.0,,,,,,,,,,17,7,10,0.4118,13,6,0.4615,False
+2013,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,19,3,0.1579,16,3,0.1875,7,2,0.2857,7,4,0.5714,,,,,,,,,,49,12,37,0.2449,33,9,0.2727,False
+2013,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,4,1,0.25,1,0,0.0,,,,,,,,,,7,1,6,0.1429,6,1,0.1667,True
+2013,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,45,14,0.3111,27,9,0.3333,37,14,0.3784,39,13,0.3333,,,,,,,,,,148,50,98,0.3378,121,41,0.3388,False
+2013,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,20,9,0.45,15,8,0.5333,18,7,0.3889,11,6,0.5455,,,,,,,,,,64,30,34,0.4688,49,22,0.449,False
+2013,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,67,28,0.4179,51,24,0.4706,47,23,0.4894,50,24,0.48,,,,,,,,,,215,99,116,0.4605,164,75,0.4573,False
+2013,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,52,23,0.4423,45,26,0.5778,51,22,0.4314,44,16,0.3636,,,,,,,,,,192,87,105,0.4531,147,61,0.415,False
+2013,73,Southwestern Illinois College,Illinois,IL,Illinois public,Public,Public,2-year,,,,,,,1,0,0.0,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2013,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,2,0.25,12,7,0.5833,10,3,0.3,13,4,0.3077,,,,,,,,,,43,16,27,0.3721,31,9,0.2903,False
+2013,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,5,1,0.2,1,0,0.0,4,3,0.75,,,,,,,,,,10,4,6,0.4,5,3,0.6,False
+2013,76,Triton College,Illinois,IL,Illinois public,Public,Public,2-year,1,1,1.0,1,1,1.0,2,2,1.0,2,0,0.0,,,,,,,,,,6,4,2,0.6667,5,3,0.6,True
+2013,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,22,14,0.6364,19,16,0.8421,19,10,0.5263,24,11,0.4583,,,,,,,,,,84,51,33,0.6071,65,35,0.5385,False
+2013,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,194,79,0.4072,157,96,0.6115,193,92,0.4767,199,92,0.4623,,,,,,,,,,743,359,384,0.4832,586,263,0.4488,False
+2013,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,84,32,0.381,100,42,0.42,86,40,0.4651,82,32,0.3902,,,,,,,,,,352,146,206,0.4148,252,104,0.4127,False
+2013,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,515,299,0.5806,400,302,0.755,467,258,0.5525,488,259,0.5307,,,,,,,,,,1870,1118,752,0.5979,1470,816,0.5551,False
+2013,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,1,0.125,4,2,0.5,6,4,0.6667,7,3,0.4286,,,,,,,,,,25,10,15,0.4,21,8,0.381,False
+2013,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,33,15,0.4545,23,18,0.7826,33,20,0.6061,23,12,0.5217,,,,,,,,,,112,65,47,0.5804,89,47,0.5281,False
+2013,92,Wheaton College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,2,2,1.0,,,,3,2,0.6667,,,,,,,,,,6,5,1,0.8333,4,3,0.75,True
+2014,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,28,8,0.2857,16,10,0.625,28,10,0.3571,16,8,0.5,,,,,,,,,,88,36,52,0.4091,72,26,0.3611,False
+2014,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,11,6,0.5455,15,5,0.3333,20,7,0.35,13,6,0.4615,,,,,,,,,,59,24,35,0.4068,44,19,0.4318,False
+2014,3,Barat College of DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,1,0,0.0,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2014,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,20,9,0.45,13,7,0.5385,22,10,0.4545,20,9,0.45,,,,,,,,,,75,35,40,0.4667,62,28,0.4516,False
+2014,5,Black Hawk College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,,,,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2014,6,Blackburn College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,1,1.0,,,,,,,,,,,,,,,,1,1,0,1.0,0,0,,True
+2014,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,33,17,0.5152,35,21,0.6,28,15,0.5357,44,14,0.3182,,,,,,,,,,140,67,73,0.4786,105,46,0.4381,False
+2014,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,11,3,0.2727,5,2,0.4,4,2,0.5,14,3,0.2143,,,,,,,,,,34,10,24,0.2941,29,8,0.2759,False
+2014,10,City Colleges of Chicago,Illinois,IL,Illinois public,Public,Public,2-year,3,1,0.3333,,,,2,1,0.5,1,1,1.0,,,,,,,,,,6,3,3,0.5,6,3,0.5,True
+2014,11,College of DuPage,Illinois,IL,Illinois public,Public,Public,2-year,2,1,0.5,2,0,0.0,1,0,0.0,,,,,,,,,,,,,5,1,4,0.2,3,1,0.3333,True
+2014,12,College of Lake County,Illinois,IL,Illinois public,Public,Public,2-year,,,,2,0,0.0,1,0,0.0,3,0,0.0,,,,,,,,,,6,0,6,0.0,4,0,0.0,True
+2014,13,Columbia College Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,3,0.3,8,3,0.375,7,3,0.4286,5,3,0.6,,,,,,,,,,30,12,18,0.4,22,9,0.4091,False
+2014,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,,,,5,2,0.4,,,,,,,,,,,,,6,2,4,0.3333,6,2,0.3333,True
+2014,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,287,116,0.4042,241,127,0.527,287,117,0.4077,281,123,0.4377,,,,,,,,,,1096,483,613,0.4407,855,356,0.4164,False
+2014,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,5,2,0.4,4,0,0.0,3,0,0.0,2,1,0.5,,,,,,,,,,14,3,11,0.2143,10,3,0.3,False
+2014,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,3,0.3,12,5,0.4167,15,3,0.2,15,6,0.4,,,,,,,,,,52,17,35,0.3269,40,12,0.3,False
+2014,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,42,20,0.4762,55,25,0.4545,40,15,0.375,47,17,0.3617,,,,,,,,,,184,77,107,0.4185,129,52,0.4031,False
+2014,20,Elgin Community College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,,,,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2014,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,30,12,0.4,25,12,0.48,29,7,0.2414,21,9,0.4286,,,,,,,,,,105,40,65,0.381,80,28,0.35,False
+2014,22,Eureka College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,1,1.0,,,,1,1,1.0,,,,,,,,,,2,2,0,1.0,1,1,1.0,True
+2014,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,19,8,0.4211,10,3,0.3,10,4,0.4,11,5,0.4545,,,,,,,,,,50,20,30,0.4,40,17,0.425,False
+2014,24,Greenville University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,0,0.0,,,,2,0,0.0,2,1,0.5,,,,,,,,,,6,1,5,0.1667,6,1,0.1667,True
+2014,25,Harper College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,,,,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2014,26,Illinois Central College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,1,1,1.0,,,,1,1,1.0,,,,,,,,,,3,2,1,0.6667,2,1,0.5,True
+2014,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,3,2,0.6667,2,1,0.5,4,3,0.75,,,,,,,,,,15,9,6,0.6,12,7,0.5833,False
+2014,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,1,0.1429,3,3,1.0,3,2,0.6667,6,2,0.3333,,,,,,,,,,19,8,11,0.4211,16,5,0.3125,False
+2014,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,135,64,0.4741,109,70,0.6422,149,79,0.5302,135,80,0.5926,,,,,,,,,,528,293,235,0.5549,419,223,0.5322,False
+2014,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,65,27,0.4154,48,24,0.5,40,18,0.45,49,18,0.3673,,,,,,,,,,202,87,115,0.4307,154,63,0.4091,False
+2014,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,2,0,0.0,,,,,,,,,,,,,2,0,2,0.0,2,0,0.0,True
+2014,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,39,8,0.2051,27,11,0.4074,31,5,0.1613,23,7,0.3043,,,,,,,,,,120,31,89,0.2583,93,20,0.2151,False
+2014,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,1,0,0.0,2,2,1.0,,,,,,,,,,4,3,1,0.75,4,3,0.75,True
+2014,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,17,7,0.4118,20,9,0.45,9,4,0.4444,20,9,0.45,,,,,,,,,,66,29,37,0.4394,46,20,0.4348,False
+2014,41,Lincoln Land Community College,Illinois,IL,Illinois public,Public,Public,2-year,,,,2,1,0.5,,,,2,0,0.0,,,,,,,,,,4,1,3,0.25,2,0,0.0,True
+2014,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,112,58,0.5179,93,55,0.5914,107,51,0.4766,102,55,0.5392,,,,,,,,,,414,219,195,0.529,321,164,0.5109,False
+2014,44,MacMurray College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,1,0.3333,2,2,1.0,4,1,0.25,1,1,1.0,,,,,,,,,,10,5,5,0.5,8,3,0.375,False
+2014,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,2,0.4,7,3,0.4286,4,1,0.25,9,3,0.3333,,,,,,,,,,25,9,16,0.36,18,6,0.3333,False
+2014,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,9,4,0.4444,7,3,0.4286,8,3,0.375,10,4,0.4,,,,,,,,,,34,14,20,0.4118,27,11,0.4074,False
+2014,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,0,0.0,1,1,1.0,3,1,0.3333,4,2,0.5,,,,,,,,,,11,4,7,0.3636,10,3,0.3,False
+2014,52,Moody Bible Institute,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,,,,1,1,1.0,,,,,,,,,,2,2,0,1.0,2,2,1.0,True
+2014,53,Moraine Valley Community College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,1,1,1.0,,,,,,,,,,,,,2,1,1,0.5,2,1,0.5,True
+2014,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,27,16,0.5926,15,11,0.7333,23,16,0.6957,30,13,0.4333,,,,,,,,,,95,56,39,0.5895,80,45,0.5625,False
+2014,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,7,1,0.1429,2,0,0.0,,,,,,,,,,11,1,10,0.0909,10,1,0.1,False
+2014,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,54,19,0.3519,60,18,0.3,40,18,0.45,45,22,0.4889,,,,,,,,,,199,77,122,0.3869,139,59,0.4245,False
+2014,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,194,110,0.567,165,106,0.6424,176,92,0.5227,186,95,0.5108,,,,,,,,,,721,403,318,0.5589,556,297,0.5342,False
+2014,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,4,0.5714,11,6,0.5455,7,5,0.7143,6,5,0.8333,,,,,,,,,,31,20,11,0.6452,20,14,0.7,False
+2014,60,Oakton Community College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,1,1,1.0,,,,1,0,0.0,,,,,,,,,,3,1,2,0.3333,2,0,0.0,True
+2014,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,12,6,0.5,4,4,1.0,4,4,1.0,8,4,0.5,,,,,,,,,,28,18,10,0.6429,24,14,0.5833,False
+2014,62,Parkland College,Illinois,IL,Illinois public,Public,Public,2-year,1,1,1.0,,,,1,1,1.0,1,1,1.0,,,,,,,,,,3,3,0,1.0,3,3,1.0,True
+2014,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,3,0.4286,2,2,1.0,2,1,0.5,3,2,0.6667,,,,,,,,,,14,8,6,0.5714,12,6,0.5,False
+2014,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,9,2,0.2222,4,1,0.25,9,3,0.3333,6,2,0.3333,,,,,,,,,,28,8,20,0.2857,24,7,0.2917,False
+2014,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,0,0.0,1,0,0.0,6,1,0.1667,8,1,0.125,,,,,,,,,,20,2,18,0.1,19,2,0.1053,False
+2014,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,36,15,0.4167,30,13,0.4333,32,17,0.5312,34,16,0.4706,,,,,,,,,,132,61,71,0.4621,102,48,0.4706,False
+2014,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,18,6,0.3333,18,10,0.5556,15,3,0.2,10,6,0.6,,,,,,,,,,61,25,36,0.4098,43,15,0.3488,False
+2014,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,46,17,0.3696,44,21,0.4773,43,17,0.3953,35,18,0.5143,,,,,,,,,,168,73,95,0.4345,124,52,0.4194,False
+2014,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,37,16,0.4324,26,10,0.3846,40,15,0.375,36,22,0.6111,,,,,,,,,,139,63,76,0.4532,113,53,0.469,False
+2014,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,4,0.4,5,3,0.6,6,5,0.8333,12,6,0.5,,,,,,,,,,33,18,15,0.5455,28,15,0.5357,False
+2014,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,4,0,0.0,,,,,,,,,,,,,,,,4,0,4,0.0,0,0,,True
+2014,76,Triton College,Illinois,IL,Illinois public,Public,Public,2-year,1,1,1.0,1,1,1.0,,,,2,2,1.0,,,,,,,,,,4,4,0,1.0,3,3,1.0,True
+2014,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,20,9,0.45,10,7,0.7,23,13,0.5652,22,13,0.5909,,,,,,,,,,75,42,33,0.56,65,35,0.5385,False
+2014,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,219,109,0.4977,172,109,0.6337,215,87,0.4047,188,106,0.5638,,,,,,,,,,794,411,383,0.5176,622,302,0.4855,False
+2014,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,44,13,0.2955,24,9,0.375,29,10,0.3448,31,16,0.5161,,,,,,,,,,128,48,80,0.375,104,39,0.375,False
+2014,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,553,323,0.5841,437,326,0.746,558,310,0.5556,540,299,0.5537,,,,,,,,,,2088,1258,830,0.6025,1651,932,0.5645,False
+2014,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,1,0.125,5,2,0.4,5,2,0.4,5,3,0.6,,,,,,,,,,23,8,15,0.3478,18,6,0.3333,False
+2014,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,22,12,0.5455,15,9,0.6,24,12,0.5,36,15,0.4167,,,,,,,,,,97,48,49,0.4948,82,39,0.4756,False
+2015,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,31,21,0.6774,26,17,0.6538,28,15,0.5357,34,16,0.4706,,,,,,,,,,119,69,50,0.5798,93,52,0.5591,False
+2015,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,18,7,0.3889,23,5,0.2174,18,5,0.2778,18,5,0.2778,,,,,,,,,,77,22,55,0.2857,54,17,0.3148,False
+2015,3,Barat College of DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,1,0,0.0,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2015,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,6,0.375,19,8,0.4211,14,3,0.2143,20,7,0.35,,,,,,,,,,69,24,45,0.3478,50,16,0.32,False
+2015,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,45,27,0.6,43,31,0.7209,46,27,0.587,52,33,0.6346,,,,,,,,,,186,118,68,0.6344,143,87,0.6084,False
+2015,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,5,0,0.0,4,1,0.25,5,0,0.0,2,0,0.0,,,,,,,,,,16,1,15,0.0625,12,0,0.0,False
+2015,10,City Colleges of Chicago,Illinois,IL,Illinois public,Public,Public,2-year,,,,1,1,1.0,,,,,,,,,,,,,,,,1,1,0,1.0,0,0,,True
+2015,11,College of DuPage,Illinois,IL,Illinois public,Public,Public,2-year,2,2,1.0,2,1,0.5,4,0,0.0,1,1,1.0,,,,,,,,,,9,4,5,0.4444,7,3,0.4286,True
+2015,13,Columbia College Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,2,0.4,6,3,0.5,3,2,0.6667,5,1,0.2,,,,,,,,,,19,8,11,0.4211,13,5,0.3846,False
+2015,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,1,0.25,3,1,0.3333,1,1,1.0,4,2,0.5,,,,,,,,,,12,5,7,0.4167,9,4,0.4444,False
+2015,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,336,151,0.4494,262,153,0.584,334,135,0.4042,273,137,0.5018,,,,,,,,,,1205,576,629,0.478,943,423,0.4486,False
+2015,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,6,2,0.3333,6,1,0.1667,11,0,0.0,5,1,0.2,,,,,,,,,,28,4,24,0.1429,22,3,0.1364,False
+2015,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,18,8,0.4444,11,8,0.7273,15,7,0.4667,13,6,0.4615,,,,,,,,,,57,29,28,0.5088,46,21,0.4565,False
+2015,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,44,13,0.2955,30,13,0.4333,31,12,0.3871,34,18,0.5294,,,,,,,,,,139,56,83,0.4029,109,43,0.3945,False
+2015,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,24,6,0.25,25,8,0.32,33,9,0.2727,31,10,0.3226,,,,,,,,,,113,33,80,0.292,88,25,0.2841,False
+2015,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,16,3,0.1875,17,6,0.3529,14,5,0.3571,19,9,0.4737,,,,,,,,,,66,23,43,0.3485,49,17,0.3469,False
+2015,24,Greenville University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,2,0,0.0,,,,,,,,,,,,,,,,3,1,2,0.3333,1,1,1.0,True
+2015,26,Illinois Central College,Illinois,IL,Illinois public,Public,Public,2-year,,,,,,,3,1,0.3333,,,,,,,,,,,,,3,1,2,0.3333,3,1,0.3333,True
+2015,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,1,0.3333,5,0,0.0,7,2,0.2857,3,1,0.3333,,,,,,,,,,18,4,14,0.2222,13,4,0.3077,False
+2015,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,5,1.0,2,2,1.0,5,4,0.8,5,2,0.4,,,,,,,,,,17,13,4,0.7647,15,11,0.7333,False
+2015,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,119,63,0.5294,112,75,0.6696,132,61,0.4621,126,68,0.5397,,,,,,,,,,489,267,222,0.546,377,192,0.5093,False
+2015,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,57,22,0.386,34,17,0.5,52,17,0.3269,60,26,0.4333,,,,,,,,,,203,82,121,0.4039,169,65,0.3846,False
+2015,32,John Marshall Law School,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,,,,,,,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2015,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,2,1.0,3,3,1.0,5,3,0.6,4,2,0.5,,,,,,,,,,14,10,4,0.7143,11,7,0.6364,False
+2015,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,51,11,0.2157,34,10,0.2941,47,8,0.1702,33,7,0.2121,,,,,,,,,,165,36,129,0.2182,131,26,0.1985,False
+2015,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,0,0.0,1,1,1.0,3,1,0.3333,,,,,,,,,,,,,6,2,4,0.3333,5,1,0.2,True
+2015,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,8,0.5,11,4,0.3636,12,5,0.4167,12,3,0.25,,,,,,,,,,51,20,31,0.3922,40,16,0.4,False
+2015,41,Lincoln Land Community College,Illinois,IL,Illinois public,Public,Public,2-year,2,1,0.5,,,,2,1,0.5,1,1,1.0,,,,,,,,,,5,3,2,0.6,5,3,0.6,True
+2015,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,115,53,0.4609,92,57,0.6196,114,44,0.386,99,55,0.5556,,,,,,,,,,420,209,211,0.4976,328,152,0.4634,False
+2015,44,MacMurray College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,0,0.0,1,1,1.0,1,1,1.0,3,0,0.0,,,,,,,,,,8,2,6,0.25,7,1,0.1429,True
+2015,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,8,3,0.375,7,3,0.4286,6,3,0.5,,,,,,,,,,26,12,14,0.4615,18,9,0.5,False
+2015,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,3,0.4286,7,4,0.5714,7,3,0.4286,7,3,0.4286,,,,,,,,,,28,13,15,0.4643,21,9,0.4286,False
+2015,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,1,0.25,2,1,0.5,,,,2,0,0.0,,,,,,,,,,8,2,6,0.25,6,1,0.1667,True
+2015,53,Moraine Valley Community College,Illinois,IL,Illinois public,Public,Public,2-year,,,,,,,,,,3,0,0.0,,,,,,,,,,3,0,3,0.0,3,0,0.0,True
+2015,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,21,10,0.4762,26,14,0.5385,17,8,0.4706,28,14,0.5,,,,,,,,,,92,46,46,0.5,66,32,0.4848,False
+2015,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,1,0,0.0,1,0,0.0,2,0,0.0,,,,,,,,,,6,1,5,0.1667,5,1,0.2,True
+2015,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,54,22,0.4074,50,20,0.4,31,13,0.4194,34,12,0.3529,,,,,,,,,,169,67,102,0.3964,119,47,0.395,False
+2015,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,206,116,0.5631,182,111,0.6099,210,93,0.4429,206,110,0.534,,,,,,,,,,804,430,374,0.5348,622,319,0.5129,False
+2015,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,9,5,0.5556,8,6,0.75,5,4,0.8,5,2,0.4,,,,,,,,,,27,17,10,0.6296,19,11,0.5789,False
+2015,60,Oakton Community College,Illinois,IL,Illinois public,Public,Public,2-year,2,1,0.5,,,,2,0,0.0,3,0,0.0,,,,,,,,,,7,1,6,0.1429,7,1,0.1429,True
+2015,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,5,0.7143,6,3,0.5,5,3,0.6,9,5,0.5556,,,,,,,,,,27,16,11,0.5926,21,13,0.619,False
+2015,62,Parkland College,Illinois,IL,Illinois public,Public,Public,2-year,,,,1,1,1.0,,,,,,,,,,,,,,,,1,1,0,1.0,0,0,,True
+2015,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,1,1,1.0,2,2,1.0,2,1,0.5,,,,,,,,,,6,5,1,0.8333,5,4,0.8,True
+2015,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,12,1,0.0833,7,3,0.4286,8,1,0.125,8,1,0.125,,,,,,,,,,35,6,29,0.1714,28,3,0.1071,False
+2015,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,3,0.4286,4,2,0.5,5,2,0.4,4,2,0.5,,,,,,,,,,20,9,11,0.45,16,7,0.4375,False
+2015,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,42,17,0.4048,47,14,0.2979,36,10,0.2778,42,13,0.3095,,,,,,,,,,167,54,113,0.3234,120,40,0.3333,False
+2015,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,25,7,0.28,4,1,0.25,12,3,0.25,16,3,0.1875,,,,,,,,,,57,14,43,0.2456,53,13,0.2453,False
+2015,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,50,18,0.36,33,17,0.5152,36,16,0.4444,40,19,0.475,,,,,,,,,,159,70,89,0.4403,126,53,0.4206,False
+2015,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,46,24,0.5217,45,34,0.7556,51,28,0.549,40,21,0.525,,,,,,,,,,182,107,75,0.5879,137,73,0.5328,False
+2015,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,12,7,0.5833,9,8,0.8889,8,5,0.625,8,6,0.75,,,,,,,,,,37,26,11,0.7027,28,18,0.6429,False
+2015,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,,,,,,,,,,,,,,,,2,0,2,0.0,1,0,0.0,True
+2015,76,Triton College,Illinois,IL,Illinois public,Public,Public,2-year,1,1,1.0,1,1,1.0,,,,,,,,,,,,,,,,2,2,0,1.0,1,1,1.0,True
+2015,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,8,0.5333,15,10,0.6667,11,3,0.2727,14,8,0.5714,,,,,,,,,,55,29,26,0.5273,40,19,0.475,False
+2015,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,203,90,0.4433,167,91,0.5449,211,105,0.4976,197,93,0.4721,,,,,,,,,,778,379,399,0.4871,611,288,0.4714,False
+2015,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,48,15,0.3125,31,17,0.5484,42,20,0.4762,30,15,0.5,,,,,,,,,,151,67,84,0.4437,120,50,0.4167,False
+2015,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,533,326,0.6116,434,325,0.7488,548,321,0.5858,548,318,0.5803,,,,,,,,,,2063,1290,773,0.6253,1629,965,0.5924,False
+2015,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,11,5,0.4545,11,2,0.1818,9,3,0.3333,6,3,0.5,,,,,,,,,,37,13,24,0.3514,26,11,0.4231,False
+2015,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,28,12,0.4286,26,15,0.5769,25,11,0.44,22,11,0.5,,,,,,,,,,101,49,52,0.4851,75,34,0.4533,False
+2016,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,23,11,0.4783,23,14,0.6087,31,11,0.3548,25,11,0.44,,,,,,,,,,102,47,55,0.4608,79,33,0.4177,False
+2016,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,10,8,0.8,16,6,0.375,12,5,0.4167,,,,,,,,,,44,22,22,0.5,34,14,0.4118,False
+2016,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,27,4,0.1481,24,10,0.4167,31,10,0.3226,21,4,0.1905,,,,,,,,,,103,28,75,0.2718,79,18,0.2278,False
+2016,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,37,19,0.5135,46,27,0.587,35,19,0.5429,34,19,0.5588,,,,,,,,,,152,84,68,0.5526,106,57,0.5377,False
+2016,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,7,1,0.1429,5,1,0.2,6,2,0.3333,5,1,0.2,,,,,,,,,,23,5,18,0.2174,18,4,0.2222,False
+2016,11,College of DuPage,Illinois,IL,Illinois public,Public,Public,2-year,2,0,0.0,1,1,1.0,3,2,0.6667,2,1,0.5,,,,,,,,,,8,4,4,0.5,7,3,0.4286,True
+2016,13,Columbia College Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,2,0,0.0,5,0,0.0,4,1,0.25,,,,,,,,,,12,1,11,0.0833,10,1,0.1,False
+2016,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,1,0.1429,2,1,0.5,4,0,0.0,2,1,0.5,,,,,,,,,,15,3,12,0.2,13,2,0.1538,False
+2016,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,374,163,0.4358,320,171,0.5344,391,167,0.4271,343,162,0.4723,,,,,,,,,,1428,663,765,0.4643,1108,492,0.444,False
+2016,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,10,1,0.1,6,2,0.3333,7,2,0.2857,6,2,0.3333,,,,,,,,,,29,7,22,0.2414,23,5,0.2174,False
+2016,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,2,0.1333,15,6,0.4,10,4,0.4,14,4,0.2857,,,,,,,,,,54,16,38,0.2963,39,10,0.2564,False
+2016,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,55,22,0.4,37,22,0.5946,50,22,0.44,35,18,0.5143,,,,,,,,,,177,84,93,0.4746,140,62,0.4429,False
+2016,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,36,10,0.2778,24,7,0.2917,32,15,0.4688,29,13,0.4483,,,,,,,,,,121,45,76,0.3719,97,38,0.3918,False
+2016,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,27,9,0.3333,21,8,0.381,28,10,0.3571,19,9,0.4737,,,,,,,,,,95,36,59,0.3789,74,28,0.3784,False
+2016,24,Greenville University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,2,0,0.0,,,,2,0,0.0,,,,,,,,,,4,0,4,0.0,2,0,0.0,True
+2016,26,Illinois Central College,Illinois,IL,Illinois public,Public,Public,2-year,,,,4,0,0.0,,,,1,0,0.0,,,,,,,,,,5,0,5,0.0,1,0,0.0,True
+2016,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,4,0.5714,7,4,0.5714,9,4,0.4444,9,3,0.3333,,,,,,,,,,32,15,17,0.4688,25,11,0.44,False
+2016,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,4,4,1.0,2,2,1.0,4,4,1.0,,,,,,,,,,11,11,0,1.0,7,7,1.0,False
+2016,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,144,67,0.4653,120,75,0.625,129,59,0.4574,128,65,0.5078,,,,,,,,,,521,266,255,0.5106,401,191,0.4763,False
+2016,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,58,24,0.4138,48,25,0.5208,51,25,0.4902,46,18,0.3913,,,,,,,,,,203,92,111,0.4532,155,67,0.4323,False
+2016,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,3,0.75,5,2,0.4,4,1,0.25,4,2,0.5,,,,,,,,,,17,8,9,0.4706,12,6,0.5,False
+2016,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,53,11,0.2075,35,12,0.3429,41,8,0.1951,35,9,0.2571,,,,,,,,,,164,40,124,0.2439,129,28,0.2171,False
+2016,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,3,3,1.0,4,2,0.5,4,3,0.75,,,,,,,,,,17,11,6,0.6471,14,8,0.5714,False
+2016,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,13,5,0.3846,18,7,0.3889,20,5,0.25,17,9,0.5294,,,,,,,,,,68,26,42,0.3824,50,19,0.38,False
+2016,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,111,56,0.5045,97,59,0.6082,113,48,0.4248,112,58,0.5179,,,,,,,,,,433,221,212,0.5104,336,162,0.4821,False
+2016,44,MacMurray College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,1,0,0.0,3,1,0.3333,2,0,0.0,,,,,,,,,,8,2,6,0.25,7,2,0.2857,True
+2016,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,11,2,0.1818,5,2,0.4,10,3,0.3,7,3,0.4286,,,,,,,,,,33,10,23,0.303,28,8,0.2857,False
+2016,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,12,5,0.4167,11,7,0.6364,18,4,0.2222,16,6,0.375,,,,,,,,,,57,22,35,0.386,46,15,0.3261,False
+2016,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,1,0.125,1,1,1.0,3,2,0.6667,2,2,1.0,,,,,,,,,,14,6,8,0.4286,13,5,0.3846,False
+2016,53,Moraine Valley Community College,Illinois,IL,Illinois public,Public,Public,2-year,2,0,0.0,1,1,1.0,2,1,0.5,2,1,0.5,,,,,,,,,,7,3,4,0.4286,6,2,0.3333,True
+2016,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,30,14,0.4667,24,12,0.5,24,12,0.5,22,12,0.5455,,,,,,,,,,100,50,50,0.5,76,38,0.5,False
+2016,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,2,1.0,2,1,0.5,4,2,0.5,5,1,0.2,,,,,,,,,,13,6,7,0.4615,11,5,0.4545,False
+2016,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,30,9,0.3,30,11,0.3667,41,12,0.2927,35,11,0.3143,,,,,,,,,,136,43,93,0.3162,106,32,0.3019,False
+2016,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,210,123,0.5857,201,125,0.6219,232,103,0.444,178,96,0.5393,,,,,,,,,,821,447,374,0.5445,620,322,0.5194,False
+2016,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,2,2,1.0,,,,4,1,0.25,,,,,,,,,,7,3,4,0.4286,5,1,0.2,True
+2016,60,Oakton Community College,Illinois,IL,Illinois public,Public,Public,2-year,,,,2,0,0.0,2,1,0.5,3,1,0.3333,,,,,,,,,,7,2,5,0.2857,5,2,0.4,True
+2016,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,7,0.5,13,7,0.5385,10,6,0.6,9,4,0.4444,,,,,,,,,,46,24,22,0.5217,33,17,0.5152,False
+2016,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,3,3,1.0,4,2,0.5,4,3,0.75,,,,,,,,,,16,11,5,0.6875,13,8,0.6154,False
+2016,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,20,6,0.3,6,1,0.1667,16,6,0.375,5,2,0.4,,,,,,,,,,47,15,32,0.3191,41,14,0.3415,False
+2016,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,4,0.5,5,3,0.6,7,3,0.4286,4,3,0.75,,,,,,,,,,24,13,11,0.5417,19,10,0.5263,False
+2016,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,38,7,0.1842,40,13,0.325,35,12,0.3429,34,10,0.2941,,,,,,,,,,147,42,105,0.2857,107,29,0.271,False
+2016,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,18,6,0.3333,24,8,0.3333,17,4,0.2353,22,5,0.2273,,,,,,,,,,81,23,58,0.284,57,15,0.2632,False
+2016,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,56,14,0.25,39,19,0.4872,38,15,0.3947,27,17,0.6296,,,,,,,,,,160,65,95,0.4062,121,46,0.3802,False
+2016,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,46,16,0.3478,43,21,0.4884,43,15,0.3488,35,16,0.4571,,,,,,,,,,167,68,99,0.4072,124,47,0.379,False
+2016,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,6,0.4,8,4,0.5,11,6,0.5455,12,6,0.5,,,,,,,,,,46,22,24,0.4783,38,18,0.4737,False
+2016,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,0,0.0,2,0,0.0,,,,,,,,,,,,,,,,6,0,6,0.0,4,0,0.0,True
+2016,76,Triton College,Illinois,IL,Illinois public,Public,Public,2-year,,,,,,,2,1,0.5,2,1,0.5,,,,,,,,,,4,2,2,0.5,4,2,0.5,True
+2016,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,8,0.5714,10,9,0.9,21,11,0.5238,10,3,0.3,,,,,,,,,,55,31,24,0.5636,45,22,0.4889,False
+2016,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,198,93,0.4697,186,101,0.543,181,83,0.4586,186,102,0.5484,,,,,,,,,,751,379,372,0.5047,565,278,0.492,False
+2016,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,51,15,0.2941,30,10,0.3333,39,9,0.2308,24,10,0.4167,,,,,,,,,,144,44,100,0.3056,114,34,0.2982,False
+2016,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,571,330,0.5779,479,373,0.7787,542,326,0.6015,530,315,0.5943,,,,,,,,,,2122,1344,778,0.6334,1643,971,0.591,False
+2016,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,10,6,0.6,5,3,0.6,4,1,0.25,,,,,,,,,,25,13,12,0.52,15,7,0.4667,False
+2016,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,23,14,0.6087,25,13,0.52,22,9,0.4091,23,11,0.4783,,,,,,,,,,93,47,46,0.5054,68,34,0.5,False
+2016,92,Wheaton College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,1,1.0,1,1,1.0,,,,,,,,,,,,,2,2,0,1.0,1,1,1.0,True
+2017,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,19,8,0.4211,16,10,0.625,19,7,0.3684,20,9,0.45,,,,,,,,,,74,34,40,0.4595,58,24,0.4138,False
+2017,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,4,0.5,8,1,0.125,17,5,0.2941,11,6,0.5455,,,,,,,,,,44,16,28,0.3636,36,15,0.4167,False
+2017,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,32,12,0.375,26,12,0.4615,27,11,0.4074,29,8,0.2759,,,,,,,,,,114,43,71,0.3772,88,31,0.3523,False
+2017,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,38,26,0.6842,34,22,0.6471,41,22,0.5366,36,24,0.6667,,,,,,,,,,149,94,55,0.6309,115,72,0.6261,False
+2017,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,9,0,0.0,9,2,0.2222,7,2,0.2857,9,0,0.0,,,,,,,,,,34,4,30,0.1176,25,2,0.08,False
+2017,11,College of DuPage,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,,,,1,0,0.0,,,,,,,,,,2,0,2,0.0,2,0,0.0,True
+2017,13,Columbia College Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,,,,2,1,0.5,2,1,0.5,,,,,,,,,,5,2,3,0.4,5,2,0.4,True
+2017,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,3,1,0.3333,3,0,0.0,1,0,0.0,,,,,,,,,,9,2,7,0.2222,6,1,0.1667,True
+2017,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,348,155,0.4454,306,152,0.4967,335,128,0.3821,323,147,0.4551,,,,,,,,,,1312,582,730,0.4436,1006,430,0.4274,False
+2017,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,7,3,0.4286,7,2,0.2857,6,1,0.1667,3,2,0.6667,,,,,,,,,,23,8,15,0.3478,16,6,0.375,False
+2017,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,3,0.2143,11,5,0.4545,10,3,0.3,18,8,0.4444,,,,,,,,,,53,19,34,0.3585,42,14,0.3333,False
+2017,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,33,16,0.4848,31,14,0.4516,31,12,0.3871,36,19,0.5278,,,,,,,,,,131,61,70,0.4656,100,47,0.47,False
+2017,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,23,8,0.3478,23,8,0.3478,18,5,0.2778,14,5,0.3571,,,,,,,,,,78,26,52,0.3333,55,18,0.3273,False
+2017,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,17,7,0.4118,23,6,0.2609,22,6,0.2727,16,6,0.375,,,,,,,,,,78,25,53,0.3205,55,19,0.3455,False
+2017,24,Greenville University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,3,0,0.0,,,,2,2,1.0,,,,,,,,,,6,2,4,0.3333,3,2,0.6667,True
+2017,26,Illinois Central College,Illinois,IL,Illinois public,Public,Public,2-year,,,,2,0,0.0,,,,2,0,0.0,,,,,,,,,,4,0,4,0.0,2,0,0.0,True
+2017,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,2,0.5,6,4,0.6667,8,3,0.375,8,3,0.375,,,,,,,,,,26,12,14,0.4615,20,8,0.4,False
+2017,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,1,0,0.0,,,,,,,,,,,,,3,0,3,0.0,2,0,0.0,True
+2017,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,141,75,0.5319,113,74,0.6549,144,64,0.4444,140,66,0.4714,,,,,,,,,,538,279,259,0.5186,425,205,0.4824,False
+2017,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,31,17,0.5484,36,23,0.6389,41,12,0.2927,33,12,0.3636,,,,,,,,,,141,64,77,0.4539,105,41,0.3905,False
+2017,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,2,1,0.5,2,1,0.5,1,1,1.0,,,,,,,,,,6,3,3,0.5,4,2,0.5,True
+2017,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,34,7,0.2059,37,7,0.1892,35,11,0.3143,34,9,0.2647,,,,,,,,,,140,34,106,0.2429,103,27,0.2621,False
+2017,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,2,0.5,2,2,1.0,3,2,0.6667,4,1,0.25,,,,,,,,,,13,7,6,0.5385,11,5,0.4545,False
+2017,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,4,0.2857,15,6,0.4,15,3,0.2,10,4,0.4,,,,,,,,,,54,17,37,0.3148,39,11,0.2821,False
+2017,39,Lewis and Clark Community College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,,,,,,,,,,4,0,4,0.0,3,0,0.0,True
+2017,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,90,47,0.5222,69,41,0.5942,93,41,0.4409,81,34,0.4198,,,,,,,,,,333,163,170,0.4895,264,122,0.4621,False
+2017,43,MacCormac College,Illinois,IL,Illinois private,Private,Private nonprofit,2-year,,,,,,,2,0,0.0,2,0,0.0,,,,,,,,,,4,0,4,0.0,4,0,0.0,True
+2017,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,4,2,0.5,3,2,0.6667,2,0,0.0,,,,,,,,,,15,7,8,0.4667,11,5,0.4545,False
+2017,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,11,3,0.2727,14,6,0.4286,11,2,0.1818,4,2,0.5,,,,,,,,,,40,13,27,0.325,26,7,0.2692,False
+2017,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,3,0.75,5,2,0.4,3,2,0.6667,3,1,0.3333,,,,,,,,,,15,8,7,0.5333,10,6,0.6,False
+2017,53,Moraine Valley Community College,Illinois,IL,Illinois public,Public,Public,2-year,3,1,0.3333,,,,,,,,,,,,,,,,,,,3,1,2,0.3333,3,1,0.3333,True
+2017,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,25,17,0.68,25,17,0.68,22,13,0.5909,15,8,0.5333,,,,,,,,,,87,55,32,0.6322,62,38,0.6129,False
+2017,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,1,0.3333,4,2,0.5,4,2,0.5,4,2,0.5,,,,,,,,,,15,7,8,0.4667,11,5,0.4545,False
+2017,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,27,14,0.5185,28,12,0.4286,30,13,0.4333,33,12,0.3636,,,,,,,,,,118,51,67,0.4322,90,39,0.4333,False
+2017,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,179,102,0.5698,180,115,0.6389,218,107,0.4908,204,104,0.5098,,,,,,,,,,781,428,353,0.548,601,313,0.5208,False
+2017,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,2,1,0.5,3,1,0.3333,,,,,,,,,,6,3,3,0.5,6,3,0.5,True
+2017,60,Oakton Community College,Illinois,IL,Illinois public,Public,Public,2-year,,,,2,1,0.5,,,,,,,,,,,,,,,,2,1,1,0.5,0,0,,True
+2017,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,3,2,0.6667,6,2,0.3333,5,3,0.6,,,,,,,,,,19,10,9,0.5263,16,8,0.5,False
+2017,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,1,0.1667,4,2,0.5,6,1,0.1667,7,2,0.2857,,,,,,,,,,23,6,17,0.2609,19,4,0.2105,False
+2017,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,2,0.25,19,5,0.2632,7,2,0.2857,8,4,0.5,,,,,,,,,,42,13,29,0.3095,23,8,0.3478,False
+2017,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,3,3,1.0,2,2,1.0,,,,,,,,,,,,,6,5,1,0.8333,3,2,0.6667,True
+2017,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,38,12,0.3158,37,12,0.3243,40,7,0.175,28,7,0.25,,,,,,,,,,143,38,105,0.2657,106,26,0.2453,False
+2017,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,9,0.6429,13,7,0.5385,13,8,0.6154,13,6,0.4615,,,,,,,,,,53,30,23,0.566,40,23,0.575,False
+2017,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,42,19,0.4524,46,15,0.3261,33,11,0.3333,32,13,0.4062,,,,,,,,,,153,58,95,0.3791,107,43,0.4019,False
+2017,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,39,23,0.5897,35,22,0.6286,33,18,0.5455,49,21,0.4286,,,,,,,,,,156,84,72,0.5385,121,62,0.5124,False
+2017,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,9,4,0.4444,7,3,0.4286,6,1,0.1667,,,,,,,,,,28,11,17,0.3929,19,7,0.3684,False
+2017,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,0,0.0,1,0,0.0,,,,,,,,,,,,,,,,4,0,4,0.0,3,0,0.0,True
+2017,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,9,4,0.4444,9,7,0.7778,9,4,0.4444,18,8,0.4444,,,,,,,,,,45,23,22,0.5111,36,16,0.4444,False
+2017,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,165,73,0.4424,149,77,0.5168,149,66,0.443,138,61,0.442,,,,,,,,,,601,277,324,0.4609,452,200,0.4425,False
+2017,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,25,14,0.56,33,14,0.4242,17,8,0.4706,29,11,0.3793,,,,,,,,,,104,47,57,0.4519,71,33,0.4648,False
+2017,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,485,288,0.5938,420,325,0.7738,472,269,0.5699,529,282,0.5331,,,,,,,,,,1906,1164,742,0.6107,1486,839,0.5646,False
+2017,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,4,0.8,6,2,0.3333,5,2,0.4,7,6,0.8571,,,,,,,,,,23,14,9,0.6087,17,12,0.7059,False
+2017,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,19,10,0.5263,16,13,0.8125,17,13,0.7647,23,17,0.7391,,,,,,,,,,75,53,22,0.7067,59,40,0.678,False
+2017,92,Wheaton College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,,,,3,1,0.3333,,,,,,,,,,4,2,2,0.5,4,2,0.5,True
+2018,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,19,13,0.6842,12,10,0.8333,29,11,0.3793,28,11,0.3929,,,,,,,,,,88,45,43,0.5114,76,35,0.4605,False
+2018,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,3,0.2143,13,7,0.5385,16,4,0.25,11,3,0.2727,,,,,,,,,,54,17,37,0.3148,41,10,0.2439,False
+2018,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,20,11,0.55,10,4,0.4,19,6,0.3158,22,11,0.5,,,,,,,,,,71,32,39,0.4507,61,28,0.459,False
+2018,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,41,21,0.5122,38,27,0.7105,42,25,0.5952,52,31,0.5962,,,,,,,,,,173,104,69,0.6012,135,77,0.5704,False
+2018,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,7,3,0.4286,4,2,0.5,4,1,0.25,5,2,0.4,,,,,,,,,,20,8,12,0.4,16,6,0.375,False
+2018,12,College of Lake County,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,,,,1,0,0.0,,,,,,,,,,,,,2,0,2,0.0,2,0,0.0,True
+2018,13,Columbia College Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,2,2,1.0,4,2,0.5,2,0,0.0,,,,,,,,,,13,7,6,0.5385,11,5,0.4545,False
+2018,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,2,1,0.5,2,1,0.5,,,,,,,,,,4,2,2,0.5,4,2,0.5,True
+2018,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,294,158,0.5374,230,143,0.6217,318,138,0.434,325,181,0.5569,,,,,,,,,,1167,620,547,0.5313,937,477,0.5091,False
+2018,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,2,1,0.5,2,0,0.0,7,1,0.1429,6,0,0.0,,,,,,,,,,17,2,15,0.1176,15,2,0.1333,False
+2018,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,21,7,0.3333,10,3,0.3,14,3,0.2143,11,8,0.7273,,,,,,,,,,56,21,35,0.375,46,18,0.3913,False
+2018,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,25,8,0.32,23,8,0.3478,27,8,0.2963,30,11,0.3667,,,,,,,,,,105,35,70,0.3333,82,27,0.3293,False
+2018,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,4,0.2667,14,5,0.3571,18,6,0.3333,22,6,0.2727,,,,,,,,,,69,21,48,0.3043,55,16,0.2909,False
+2018,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,21,7,0.3333,13,1,0.0769,22,3,0.1364,17,5,0.2941,,,,,,,,,,73,16,57,0.2192,60,15,0.25,False
+2018,24,Greenville University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,1,1,1.0,,,,,,,,,,,,,,,,2,2,0,1.0,1,1,1.0,True
+2018,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,2,0.2,,,,3,0,0.0,7,4,0.5714,,,,,,,,,,20,6,14,0.3,20,6,0.3,False
+2018,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,1,1,1.0,1,1,1.0,1,1,1.0,,,,,,,,,,4,4,0,1.0,3,3,1.0,True
+2018,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,129,69,0.5349,93,59,0.6344,140,70,0.5,148,82,0.5541,,,,,,,,,,510,280,230,0.549,417,221,0.53,False
+2018,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,31,14,0.4516,25,16,0.64,34,13,0.3824,40,16,0.4,,,,,,,,,,130,59,71,0.4538,105,43,0.4095,False
+2018,32,John Marshall Law School,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,,,,1,1,1.0,,,,,,,,,,1,1,0,1.0,1,1,1.0,True
+2018,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,1,0.25,2,1,0.5,2,1,0.5,2,1,0.5,,,,,,,,,,10,4,6,0.4,8,3,0.375,False
+2018,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,33,9,0.2727,21,9,0.4286,25,10,0.4,28,11,0.3929,,,,,,,,,,107,39,68,0.3645,86,30,0.3488,False
+2018,35,Kendall College,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,1,1,1.0,1,1,1.0,1,1,1.0,1,0,0.0,,,,,,,,,,4,3,1,0.75,3,2,0.6667,True
+2018,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,1,0,0.0,2,1,0.5,,,,,,,,,,3,1,2,0.3333,3,1,0.3333,True
+2018,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,5,0.5,11,5,0.4545,18,6,0.3333,17,7,0.4118,,,,,,,,,,56,23,33,0.4107,45,18,0.4,False
+2018,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,100,59,0.59,74,44,0.5946,116,53,0.4569,110,65,0.5909,,,,,,,,,,400,221,179,0.5525,326,177,0.5429,False
+2018,43,MacCormac College,Illinois,IL,Illinois private,Private,Private nonprofit,2-year,,,,,,,1,0,0.0,2,0,0.0,,,,,,,,,,3,0,3,0.0,3,0,0.0,True
+2018,46,McHenry County College,Illinois,IL,Illinois public,Public,Public,2-year,,,,,,,1,0,0.0,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2018,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,2,0.3333,5,3,0.6,10,3,0.3,6,4,0.6667,,,,,,,,,,27,12,15,0.4444,22,9,0.4091,False
+2018,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,7,0.5,10,1,0.1,11,6,0.5455,16,5,0.3125,,,,,,,,,,51,19,32,0.3725,41,18,0.439,False
+2018,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,2,1,0.5,1,1,1.0,3,1,0.3333,,,,,,,,,,6,3,3,0.5,4,2,0.5,True
+2018,53,Moraine Valley Community College,Illinois,IL,Illinois public,Public,Public,2-year,1,1,1.0,1,1,1.0,1,1,1.0,1,1,1.0,,,,,,,,,,4,4,0,1.0,3,3,1.0,True
+2018,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,21,9,0.4286,16,8,0.5,23,11,0.4783,30,15,0.5,,,,,,,,,,90,43,47,0.4778,74,35,0.473,False
+2018,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,2,0.4,4,2,0.5,4,2,0.5,5,1,0.2,,,,,,,,,,18,7,11,0.3889,14,5,0.3571,False
+2018,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,24,10,0.4167,20,13,0.65,39,11,0.2821,24,10,0.4167,,,,,,,,,,107,44,63,0.4112,87,31,0.3563,False
+2018,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,167,103,0.6168,118,89,0.7542,199,80,0.402,214,109,0.5093,,,,,,,,,,698,381,317,0.5458,580,292,0.5034,False
+2018,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,2,1.0,1,1,1.0,2,0,0.0,,,,,,,,,,,,,5,3,2,0.6,4,2,0.5,True
+2018,60,Oakton Community College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,1,0,0.0,,,,,,,,,,,,,,,,2,0,2,0.0,1,0,0.0,True
+2018,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,2,0.2857,5,1,0.2,7,3,0.4286,7,4,0.5714,,,,,,,,,,26,10,16,0.3846,21,9,0.4286,False
+2018,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,1,0.25,3,1,0.3333,6,4,0.6667,5,1,0.2,,,,,,,,,,18,7,11,0.3889,15,6,0.4,False
+2018,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,4,0.4,9,4,0.4444,11,2,0.1818,9,4,0.4444,,,,,,,,,,39,14,25,0.359,30,10,0.3333,False
+2018,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,5,0.8333,4,3,0.75,4,4,1.0,6,5,0.8333,,,,,,,,,,20,17,3,0.85,16,14,0.875,False
+2018,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,20,11,0.55,22,9,0.4091,28,8,0.2857,28,13,0.4643,,,,,,,,,,98,41,57,0.4184,76,32,0.4211,False
+2018,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,10,5,0.5,9,5,0.5556,12,7,0.5833,,,,,,,,,,37,20,17,0.5405,27,15,0.5556,False
+2018,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,37,13,0.3514,49,18,0.3673,55,18,0.3273,40,14,0.35,,,,,,,,,,181,63,118,0.3481,132,45,0.3409,False
+2018,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,30,13,0.4333,27,14,0.5185,30,17,0.5667,35,18,0.5143,,,,,,,,,,122,62,60,0.5082,95,48,0.5053,False
+2018,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,3,0.375,4,4,1.0,8,5,0.625,8,4,0.5,,,,,,,,,,28,16,12,0.5714,24,12,0.5,False
+2018,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,2,1,0.5,3,1,0.3333,3,2,0.6667,,,,,,,,,,11,6,5,0.5455,9,5,0.5556,False
+2018,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,1,0.3333,4,1,0.25,3,3,1.0,5,3,0.6,,,,,,,,,,15,8,7,0.5333,11,7,0.6364,False
+2018,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,135,61,0.4519,109,64,0.5872,164,68,0.4146,136,69,0.5074,,,,,,,,,,544,262,282,0.4816,435,198,0.4552,False
+2018,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,22,10,0.4545,11,7,0.6364,22,8,0.3636,26,12,0.4615,,,,,,,,,,81,37,44,0.4568,70,30,0.4286,False
+2018,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,407,246,0.6044,302,236,0.7815,422,252,0.5972,439,273,0.6219,,,,,,,,,,1570,1007,563,0.6414,1268,771,0.608,False
+2018,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,4,0,0.0,5,2,0.4,6,2,0.3333,,,,,,,,,,20,7,13,0.35,16,7,0.4375,False
+2018,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,15,7,0.4667,10,8,0.8,21,9,0.4286,14,8,0.5714,,,,,,,,,,60,32,28,0.5333,50,24,0.48,False
+2018,92,Wheaton College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,0,0.0,,,,,,,1,1,1.0,,,,,,,,,,3,1,2,0.3333,3,1,0.3333,True
+2019,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,19,10,0.5263,17,12,0.7059,23,12,0.5217,18,9,0.5,,,,,,,,,,77,43,34,0.5584,60,31,0.5167,False
+2019,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,18,9,0.5,11,5,0.4545,19,8,0.4211,14,6,0.4286,,,,,,,,,,62,28,34,0.4516,51,23,0.451,False
+2019,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,13,5,0.3846,11,5,0.4545,9,3,0.3333,8,5,0.625,,,,,,,,,,41,18,23,0.439,30,13,0.4333,False
+2019,6,Blackburn College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,1,1.0,,,,1,1,1.0,,,,,,,,,,2,2,0,1.0,1,1,1.0,True
+2019,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,39,19,0.4872,25,21,0.84,29,16,0.5517,20,10,0.5,,,,,,,,,,113,66,47,0.5841,88,45,0.5114,False
+2019,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,2,2,1.0,,,,5,0,0.0,2,2,1.0,,,,,,,,,,9,4,5,0.4444,9,4,0.4444,True
+2019,13,Columbia College Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,,,,2,2,1.0,,,,,,,,,,2,2,0,1.0,2,2,1.0,True
+2019,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,2,1,0.5,1,1,1.0,4,1,0.25,,,,,,,,,,9,4,5,0.4444,7,3,0.4286,True
+2019,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,254,133,0.5236,235,125,0.5319,340,135,0.3971,203,116,0.5714,,,,,,,,,,1032,509,523,0.4932,797,384,0.4818,False
+2019,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,5,1,0.2,3,0,0.0,7,1,0.1429,2,0,0.0,,,,,,,,,,17,2,15,0.1176,14,2,0.1429,False
+2019,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,7,0.4375,14,7,0.5,17,7,0.4118,6,3,0.5,,,,,,,,,,53,24,29,0.4528,39,17,0.4359,False
+2019,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,14,5,0.3571,10,5,0.5,13,4,0.3077,9,4,0.4444,,,,,,,,,,46,18,28,0.3913,36,13,0.3611,False
+2019,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,6,0.4,11,6,0.5455,19,4,0.2105,14,6,0.4286,,,,,,,,,,59,22,37,0.3729,48,16,0.3333,False
+2019,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,9,3,0.3333,16,4,0.25,11,4,0.3636,9,4,0.4444,,,,,,,,,,45,15,30,0.3333,29,11,0.3793,False
+2019,24,Greenville University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,1,0.3333,2,0,0.0,3,0,0.0,2,2,1.0,,,,,,,,,,10,3,7,0.3,8,3,0.375,False
+2019,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,3,0.75,9,4,0.4444,4,2,0.5,3,2,0.6667,,,,,,,,,,20,11,9,0.55,11,7,0.6364,False
+2019,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,,,,2,1,0.5,,,,,,,,,,,,,3,1,2,0.3333,3,1,0.3333,True
+2019,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,127,64,0.5039,91,71,0.7802,140,69,0.4929,104,67,0.6442,,,,,,,,,,462,271,191,0.5866,371,200,0.5391,False
+2019,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,35,18,0.5143,33,17,0.5152,43,13,0.3023,37,17,0.4595,,,,,,,,,,148,65,83,0.4392,115,48,0.4174,False
+2019,32,John Marshall Law School,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,2,1,0.5,1,1,1.0,,,,,,,,,,,,,4,2,2,0.5,2,1,0.5,True
+2019,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,3,1.0,3,2,0.6667,3,1,0.3333,2,2,1.0,,,,,,,,,,11,8,3,0.7273,8,6,0.75,False
+2019,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,21,6,0.2857,20,9,0.45,29,8,0.2759,16,8,0.5,,,,,,,,,,86,31,55,0.3605,66,22,0.3333,False
+2019,35,Kendall College,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,,,,,,,,,,1,1,1.0,,,,,,,,,,1,1,0,1.0,1,1,1.0,True
+2019,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,,,,,,,3,1,0.3333,,,,,,,,,,4,1,3,0.25,4,1,0.25,True
+2019,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,11,3,0.2727,5,3,0.6,19,4,0.2105,11,3,0.2727,,,,,,,,,,46,13,33,0.2826,41,10,0.2439,False
+2019,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,95,44,0.4632,74,47,0.6351,86,37,0.4302,57,37,0.6491,,,,,,,,,,312,165,147,0.5288,238,118,0.4958,False
+2019,43,MacCormac College,Illinois,IL,Illinois private,Private,Private nonprofit,2-year,1,0,0.0,,,,,,,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2019,44,MacMurray College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,1,1,1.0,1,1,1.0,3,1,0.3333,,,,,,,,,,6,4,2,0.6667,5,3,0.6,True
+2019,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,1,0.1667,4,2,0.5,5,3,0.6,4,2,0.5,,,,,,,,,,19,8,11,0.4211,15,6,0.4,False
+2019,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,6,0.6,13,9,0.6923,5,3,0.6,9,3,0.3333,,,,,,,,,,37,21,16,0.5676,24,12,0.5,False
+2019,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,2,0.25,2,0,0.0,7,3,0.4286,4,1,0.25,,,,,,,,,,21,6,15,0.2857,19,6,0.3158,False
+2019,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,18,8,0.4444,11,8,0.7273,25,12,0.48,10,7,0.7,,,,,,,,,,64,35,29,0.5469,53,27,0.5094,False
+2019,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,0,0.0,2,1,0.5,3,1,0.3333,4,1,0.25,,,,,,,,,,11,3,8,0.2727,9,2,0.2222,False
+2019,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,29,9,0.3103,15,10,0.6667,30,9,0.3,26,10,0.3846,,,,,,,,,,100,38,62,0.38,85,28,0.3294,False
+2019,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,163,86,0.5276,143,84,0.5874,176,76,0.4318,155,78,0.5032,,,,,,,,,,637,324,313,0.5086,494,240,0.4858,False
+2019,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,4,3,0.75,5,3,0.6,3,3,1.0,,,,,,,,,,15,11,4,0.7333,11,8,0.7273,False
+2019,60,Oakton Community College,Illinois,IL,Illinois public,Public,Public,2-year,1,0,0.0,1,0,0.0,,,,1,1,1.0,,,,,,,,,,3,1,2,0.3333,2,1,0.5,True
+2019,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,7,0.7,9,5,0.5556,13,8,0.6154,9,7,0.7778,,,,,,,,,,41,27,14,0.6585,32,22,0.6875,False
+2019,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,3,2,0.6667,4,1,0.25,5,2,0.4,,,,,,,,,,18,8,10,0.4444,15,6,0.4,False
+2019,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,1,0.1429,4,1,0.25,11,2,0.1818,5,2,0.4,,,,,,,,,,27,6,21,0.2222,23,5,0.2174,False
+2019,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,1,0.3333,5,2,0.4,5,2,0.4,3,2,0.6667,,,,,,,,,,16,7,9,0.4375,11,5,0.4545,False
+2019,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,21,4,0.1905,16,5,0.3125,28,11,0.3929,16,7,0.4375,,,,,,,,,,81,27,54,0.3333,65,22,0.3385,False
+2019,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,17,7,0.4118,12,8,0.6667,18,3,0.1667,15,9,0.6,,,,,,,,,,62,27,35,0.4355,50,19,0.38,False
+2019,70,Shimer College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,,,,1,1,1.0,1,1,1.0,,,,,,,,,,3,2,1,0.6667,3,2,0.6667,True
+2019,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,54,17,0.3148,31,13,0.4194,44,20,0.4545,39,16,0.4103,,,,,,,,,,168,66,102,0.3929,137,53,0.3869,False
+2019,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,36,18,0.5,27,18,0.6667,34,13,0.3824,28,15,0.5357,,,,,,,,,,125,64,61,0.512,98,46,0.4694,False
+2019,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,6,0.6,6,4,0.6667,7,6,0.8571,8,5,0.625,,,,,,,,,,31,21,10,0.6774,25,17,0.68,False
+2019,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,2,0,0.0,2,0,0.0,,,,,,,,,,,,,4,0,4,0.0,2,0,0.0,True
+2019,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,2,1,0.5,1,0,0.0,1,1,1.0,,,,,,,,,,5,2,3,0.4,3,1,0.3333,True
+2019,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,144,72,0.5,140,83,0.5929,146,62,0.4247,117,58,0.4957,,,,,,,,,,547,275,272,0.5027,407,192,0.4717,False
+2019,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,11,8,0.7273,15,8,0.5333,15,11,0.7333,10,5,0.5,,,,,,,,,,51,32,19,0.6275,36,24,0.6667,False
+2019,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,361,251,0.6953,306,238,0.7778,409,233,0.5697,319,195,0.6113,,,,,,,,,,1395,917,478,0.6573,1089,679,0.6235,False
+2019,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,4,0.5714,7,5,0.7143,12,5,0.4167,7,4,0.5714,,,,,,,,,,33,18,15,0.5455,26,13,0.5,False
+2019,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,13,8,0.6154,9,6,0.6667,14,8,0.5714,7,2,0.2857,,,,,,,,,,43,24,19,0.5581,34,18,0.5294,False
+2019,92,Wheaton College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,1,0,0.0,,,,,,,,,,,,,2,1,1,0.5,2,1,0.5,True
+2020,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,21,14,0.6667,9,8,0.8889,24,10,0.4167,19,7,0.3684,,,,,,,,,,73,39,34,0.5342,64,31,0.4844,False
+2020,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,3,0.3,11,7,0.6364,14,6,0.4286,10,8,0.8,,,,,,,,,,45,24,21,0.5333,34,17,0.5,False
+2020,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,4,0.6667,16,4,0.25,17,4,0.2353,10,5,0.5,,,,,,,,,,49,17,32,0.3469,33,13,0.3939,False
+2020,6,Blackburn College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,,,,1,1,1.0,2,1,0.5,,,,,,,,,,6,4,2,0.6667,6,4,0.6667,True
+2020,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,25,14,0.56,14,13,0.9286,24,13,0.5417,22,14,0.6364,,,,,,,,,,85,54,31,0.6353,71,41,0.5775,False
+2020,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,2,0,0.0,,,,5,1,0.2,1,1,1.0,,,,,,,,,,8,2,6,0.25,8,2,0.25,True
+2020,13,Columbia College Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,2,1,0.5,6,2,0.3333,3,2,0.6667,,,,,,,,,,13,6,7,0.4615,11,5,0.4545,False
+2020,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,0,0.0,1,0,0.0,3,0,0.0,,,,,,,,,,5,0,5,0.0,4,0,0.0,True
+2020,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,194,98,0.5052,185,120,0.6486,241,108,0.4481,180,102,0.5667,,,,,,,,,,800,428,372,0.535,615,308,0.5008,False
+2020,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,2,1,0.5,2,1,0.5,2,1,0.5,1,0,0.0,,,,,,,,,,7,3,4,0.4286,5,2,0.4,True
+2020,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,12,1,0.0833,7,1,0.1429,14,3,0.2143,8,5,0.625,,,,,,,,,,41,10,31,0.2439,34,9,0.2647,False
+2020,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,17,6,0.3529,7,6,0.8571,14,3,0.2143,10,5,0.5,,,,,,,,,,48,20,28,0.4167,41,14,0.3415,False
+2020,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,12,3,0.25,10,3,0.3,18,5,0.2778,6,3,0.5,,,,,,,,,,46,14,32,0.3043,36,11,0.3056,False
+2020,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,10,7,0.7,4,2,0.5,15,4,0.2667,12,7,0.5833,,,,,,,,,,41,20,21,0.4878,37,18,0.4865,False
+2020,24,Greenville University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,,,,2,2,1.0,1,1,1.0,,,,,,,,,,4,3,1,0.75,4,3,0.75,True
+2020,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,5,2,0.4,,,,,,,,,,,,,7,2,5,0.2857,6,2,0.3333,True
+2020,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,126,72,0.5714,83,61,0.7349,111,60,0.5405,92,58,0.6304,,,,,,,,,,412,251,161,0.6092,329,190,0.5775,False
+2020,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,40,21,0.525,30,20,0.6667,39,22,0.5641,35,18,0.5143,,,,,,,,,,144,81,63,0.5625,114,61,0.5351,False
+2020,31,Indiana University Bloomington,Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,161,113,0.7019,127,117,0.9213,144,113,0.7847,151,105,0.6954,,,,,,,,,,583,448,135,0.7684,456,331,0.7259,False
+2020,32,John Marshall Law School,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,,,,,,,,,,,,,,,,1,1,0,1.0,1,1,1.0,True
+2020,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,5,3,0.6,6,4,0.6667,4,3,0.75,,,,,,,,,,21,13,8,0.619,16,10,0.625,False
+2020,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,20,6,0.3,7,3,0.4286,14,4,0.2857,7,5,0.7143,,,,,,,,,,48,18,30,0.375,41,15,0.3659,False
+2020,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,2,0,0.0,1,0,0.0,,,,,,,,,,3,0,3,0.0,3,0,0.0,True
+2020,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,11,5,0.4545,4,2,0.5,16,4,0.25,3,0,0.0,,,,,,,,,,34,11,23,0.3235,30,9,0.3,False
+2020,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,69,40,0.5797,43,30,0.6977,80,39,0.4875,54,38,0.7037,,,,,,,,,,246,147,99,0.5976,203,117,0.5764,False
+2020,43,MacCormac College,Illinois,IL,Illinois private,Private,Private nonprofit,2-year,1,0,0.0,,,,1,0,0.0,,,,,,,,,,,,,2,0,2,0.0,2,0,0.0,True
+2020,45,Marquette University,Outside Illinois,WI,Outside Illinois,Private,Private nonprofit,4-year / graduate,17,13,0.7647,9,8,0.8889,27,18,0.6667,20,11,0.55,,,,,,,,,,73,50,23,0.6849,64,42,0.6562,False
+2020,46,McHenry County College,Illinois,IL,Illinois public,Public,Public,2-year,,,,,,,2,0,0.0,,,,,,,,,,,,,2,0,2,0.0,2,0,0.0,True
+2020,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,2,0.3333,2,2,1.0,3,2,0.6667,1,1,1.0,,,,,,,,,,12,7,5,0.5833,10,5,0.5,False
+2020,48,Michigan State University,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,7,4,0.5714,5,5,1.0,9,8,0.8889,4,3,0.75,,,,,,,,,,25,20,5,0.8,20,15,0.75,False
+2020,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,2,1,0.5,12,6,0.5,5,4,0.8,,,,,,,,,,24,14,10,0.5833,22,13,0.5909,False
+2020,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,5,3,0.6,3,1,0.3333,4,4,1.0,,,,,,,,,,18,11,7,0.6111,13,8,0.6154,False
+2020,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,13,6,0.4615,11,7,0.6364,17,5,0.2941,15,8,0.5333,,,,,,,,,,56,26,30,0.4643,45,19,0.4222,False
+2020,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,1,0,0.0,2,2,1.0,2,0,0.0,,,,,,,,,,10,5,5,0.5,9,5,0.5556,False
+2020,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,31,10,0.3226,17,7,0.4118,36,10,0.2778,23,12,0.5217,,,,,,,,,,107,39,68,0.3645,90,32,0.3556,False
+2020,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,171,94,0.5497,99,68,0.6869,198,92,0.4646,127,73,0.5748,,,,,,,,,,595,327,268,0.5496,496,259,0.5222,False
+2020,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,2,0.5,4,2,0.5,5,2,0.4,4,3,0.75,,,,,,,,,,17,9,8,0.5294,13,7,0.5385,False
+2020,60,Oakton Community College,Illinois,IL,Illinois public,Public,Public,2-year,3,1,0.3333,3,1,0.3333,1,1,1.0,,,,,,,,,,,,,7,3,4,0.4286,4,2,0.5,True
+2020,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,3,0.4286,10,8,0.8,7,5,0.7143,8,6,0.75,,,,,,,,,,32,22,10,0.6875,22,14,0.6364,False
+2020,63,Purdue University (main campus),Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,29,19,0.6552,19,13,0.6842,26,14,0.5385,31,16,0.5161,,,,,,,,,,105,62,43,0.5905,86,49,0.5698,False
+2020,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,0,0.0,2,1,0.5,2,1,0.5,4,0,0.0,,,,,,,,,,10,2,8,0.2,8,1,0.125,False
+2020,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,2,1.0,2,2,1.0,4,2,0.5,6,1,0.1667,,,,,,,,,,14,7,7,0.5,12,5,0.4167,False
+2020,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,5,4,0.8,5,2,0.4,4,4,1.0,,,,,,,,,,19,13,6,0.6842,14,9,0.6429,False
+2020,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,24,9,0.375,12,5,0.4167,23,7,0.3043,13,7,0.5385,,,,,,,,,,72,28,44,0.3889,60,23,0.3833,False
+2020,68,Saint Louis University (main campus),Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,5,3,0.6,4,4,1.0,10,4,0.4,7,6,0.8571,,,,,,,,,,26,17,9,0.6538,22,13,0.5909,False
+2020,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,20,9,0.45,8,7,0.875,15,8,0.5333,12,7,0.5833,,,,,,,,,,55,31,24,0.5636,47,24,0.5106,False
+2020,70,Shimer College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,2,1,0.5,,,,,,,,,,,,,,,,3,2,1,0.6667,1,1,1.0,True
+2020,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,30,13,0.4333,24,11,0.4583,32,9,0.2812,21,10,0.4762,,,,,,,,,,107,43,64,0.4019,83,32,0.3855,False
+2020,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,36,20,0.5556,33,21,0.6364,39,21,0.5385,35,21,0.6,,,,,,,,,,143,83,60,0.5804,110,62,0.5636,False
+2020,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,11,5,0.4545,7,5,0.7143,4,1,0.25,7,6,0.8571,,,,,,,,,,29,17,12,0.5862,22,12,0.5455,False
+2020,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,,,,1,0,0.0,,,,,,,,,,3,0,3,0.0,2,0,0.0,True
+2020,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,5,5,1.0,4,4,1.0,4,3,0.75,,,,,,,,,,19,15,4,0.7895,14,10,0.7143,False
+2020,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,131,60,0.458,84,48,0.5714,149,61,0.4094,104,65,0.625,,,,,,,,,,468,234,234,0.5,384,186,0.4844,False
+2020,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,20,13,0.65,14,11,0.7857,23,11,0.4783,17,12,0.7059,,,,,,,,,,74,47,27,0.6351,60,36,0.6,False
+2020,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,355,235,0.662,258,227,0.8798,396,255,0.6439,331,236,0.713,,,,,,,,,,1340,953,387,0.7112,1082,726,0.671,False
+2020,81,University of Iowa,Outside Illinois,IA,Outside Illinois,Public,Public,4-year / graduate,23,19,0.8261,23,21,0.913,33,25,0.7576,31,22,0.7097,,,,,,,,,,110,87,23,0.7909,87,66,0.7586,False
+2020,82,University of Michigan-Ann Arbor,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,5,4,0.8,3,3,1.0,4,3,0.75,7,1,0.1429,,,,,,,,,,19,11,8,0.5789,16,8,0.5,False
+2020,83,University of Missouri-Columbia,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,11,8,0.7273,6,6,1.0,9,8,0.8889,11,10,0.9091,,,,,,,,,,37,32,5,0.8649,31,26,0.8387,False
+2020,84,University of Missouri-St. Louis,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,,,,1,0,0.0,2,2,1.0,3,3,1.0,,,,,,,,,,6,5,1,0.8333,5,5,1.0,True
+2020,85,University of Notre Dame,Outside Illinois,IN,Outside Illinois,Private,Private nonprofit,4-year / graduate,52,45,0.8654,45,41,0.9111,65,46,0.7077,54,44,0.8148,,,,,,,,,,216,176,40,0.8148,171,135,0.7895,False
+2020,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,3,0.3,5,4,0.8,6,2,0.3333,4,3,0.75,,,,,,,,,,25,12,13,0.48,20,8,0.4,False
+2020,87,University of Wisconsin-M (Madison or Milwaukee),Outside Illinois,WI,Outside Illinois,Public,Public,4-year / graduate,12,9,0.75,12,12,1.0,12,11,0.9167,11,10,0.9091,,,,,,,,,,47,42,5,0.8936,35,30,0.8571,False
+2020,88,Washington University in St. Louis,Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,5,4,0.8,3,3,1.0,3,3,1.0,5,4,0.8,,,,,,,,,,16,14,2,0.875,13,11,0.8462,False
+2020,89,Webster University,Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,2,0,0.0,,,,1,1,1.0,1,1,1.0,,,,,,,,,,4,2,2,0.5,4,2,0.5,True
+2020,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,9,4,0.4444,13,6,0.4615,15,4,0.2667,10,5,0.5,,,,,,,,,,47,19,28,0.4043,34,13,0.3824,False
+2020,91,Western Michigan University,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,6,2,0.3333,4,2,0.5,3,2,0.6667,4,2,0.5,,,,,,,,,,17,8,9,0.4706,13,6,0.4615,False
+2021,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,23,12,0.5217,15,10,0.6667,29,16,0.5517,23,11,0.4783,,,,,,,,,,90,49,41,0.5444,75,39,0.52,False
+2021,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,19,6,0.3158,21,9,0.4286,13,8,0.6154,10,6,0.6,,,,,,,,,,63,29,34,0.4603,42,20,0.4762,False
+2021,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,2,0.3333,6,3,0.5,13,2,0.1538,7,3,0.4286,,,,,,,,,,32,10,22,0.3125,26,7,0.2692,False
+2021,6,Blackburn College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,1,1.0,1,1,1.0,,,,,,,,,,,,,2,2,0,1.0,1,1,1.0,True
+2021,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,21,13,0.619,18,16,0.8889,29,14,0.4828,26,17,0.6538,,,,,,,,,,94,60,34,0.6383,76,44,0.5789,False
+2021,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,6,1,0.1667,4,1,0.25,8,1,0.125,4,1,0.25,,,,,,,,,,22,4,18,0.1818,18,3,0.1667,False
+2021,13,Columbia College Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,1,0.3333,6,2,0.3333,1,1,1.0,2,1,0.5,,,,,,,,,,12,5,7,0.4167,6,3,0.5,False
+2021,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,1,1.0,5,1,0.2,3,1,0.3333,,,,,,,,,,9,3,6,0.3333,8,2,0.25,True
+2021,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,222,92,0.4144,167,93,0.5569,253,94,0.3715,178,95,0.5337,,,,,,,,,,820,374,446,0.4561,653,281,0.4303,False
+2021,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,2,0,0.0,,,,,,,3,2,0.6667,,,,,,,,,,5,2,3,0.4,5,2,0.4,True
+2021,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,5,0.3571,9,5,0.5556,9,4,0.4444,8,3,0.375,,,,,,,,,,40,17,23,0.425,31,12,0.3871,False
+2021,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,13,4,0.3077,7,5,0.7143,23,6,0.2609,11,4,0.3636,,,,,,,,,,54,19,35,0.3519,47,14,0.2979,False
+2021,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,5,0.3333,4,3,0.75,12,3,0.25,12,6,0.5,,,,,,,,,,43,17,26,0.3953,39,14,0.359,False
+2021,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,14,3,0.2143,9,7,0.7778,15,4,0.2667,8,3,0.375,,,,,,,,,,46,17,29,0.3696,37,10,0.2703,False
+2021,24,Greenville University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,2,1,0.5,,,,,,,,,,,,,4,1,3,0.25,3,1,0.3333,True
+2021,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,3,0.4286,2,2,1.0,3,2,0.6667,2,1,0.5,,,,,,,,,,14,8,6,0.5714,12,6,0.5,False
+2021,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,1,1,1.0,,,,,,,,,,,,,2,2,0,1.0,2,2,1.0,True
+2021,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,124,54,0.4355,68,50,0.7353,108,46,0.4259,83,52,0.6265,,,,,,,,,,383,202,181,0.5274,315,152,0.4825,False
+2021,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,37,15,0.4054,23,16,0.6957,29,15,0.5172,35,12,0.3429,,,,,,,,,,124,58,66,0.4677,101,42,0.4158,False
+2021,31,Indiana University Bloomington,Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,144,106,0.7361,102,94,0.9216,131,99,0.7557,146,105,0.7192,,,,,,,,,,523,404,119,0.7725,421,310,0.7363,False
+2021,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,2,0.5,2,2,1.0,4,0,0.0,4,1,0.25,,,,,,,,,,14,5,9,0.3571,12,3,0.25,False
+2021,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,11,3,0.2727,12,6,0.5,17,2,0.1176,13,4,0.3077,,,,,,,,,,53,15,38,0.283,41,9,0.2195,False
+2021,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,3,3,1.0,6,2,0.3333,4,1,0.25,,,,,,,,,,15,7,8,0.4667,12,4,0.3333,False
+2021,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,11,6,0.5455,10,4,0.4,12,4,0.3333,9,6,0.6667,,,,,,,,,,42,20,22,0.4762,32,16,0.5,False
+2021,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,58,30,0.5172,44,34,0.7727,71,35,0.493,48,35,0.7292,,,,,,,,,,221,134,87,0.6063,177,100,0.565,False
+2021,44,MacMurray College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,1,0,0.0,,,,,,,,,,,,,,,,3,1,2,0.3333,2,1,0.5,True
+2021,45,Marquette University,Outside Illinois,WI,Outside Illinois,Private,Private nonprofit,4-year / graduate,18,10,0.5556,14,10,0.7143,17,8,0.4706,16,12,0.75,,,,,,,,,,65,40,25,0.6154,51,30,0.5882,False
+2021,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,2,0.2857,2,1,0.5,1,1,1.0,2,2,1.0,,,,,,,,,,12,6,6,0.5,10,5,0.5,False
+2021,48,Michigan State University,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,15,5,0.3333,5,4,0.8,7,3,0.4286,6,3,0.5,,,,,,,,,,33,15,18,0.4545,28,11,0.3929,False
+2021,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,9,3,0.3333,5,4,0.8,5,0,0.0,9,4,0.4444,,,,,,,,,,28,11,17,0.3929,23,7,0.3043,False
+2021,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,2,0.5,4,4,1.0,1,1,1.0,2,2,1.0,,,,,,,,,,11,9,2,0.8182,7,5,0.7143,False
+2021,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,19,7,0.3684,9,6,0.6667,13,5,0.3846,10,4,0.4,,,,,,,,,,51,22,29,0.4314,42,16,0.381,False
+2021,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,3,1,0.3333,6,3,0.5,8,3,0.375,,,,,,,,,,18,8,10,0.4444,15,7,0.4667,False
+2021,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,22,8,0.3636,19,8,0.4211,32,9,0.2812,19,8,0.4211,,,,,,,,,,92,33,59,0.3587,73,25,0.3425,False
+2021,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,151,82,0.543,119,76,0.6387,169,80,0.4734,123,63,0.5122,,,,,,,,,,562,301,261,0.5356,443,225,0.5079,False
+2021,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,3,0,0.0,,,,,,,,,,,,,5,0,5,0.0,4,0,0.0,True
+2021,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,5,0.7143,7,4,0.5714,10,5,0.5,3,3,1.0,,,,,,,,,,27,17,10,0.6296,20,13,0.65,False
+2021,63,Purdue University (main campus),Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,25,10,0.4,15,10,0.6667,26,7,0.2692,18,8,0.4444,,,,,,,,,,84,35,49,0.4167,69,25,0.3623,False
+2021,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,0,0.0,,,,1,1,1.0,1,0,0.0,,,,,,,,,,6,1,5,0.1667,6,1,0.1667,True
+2021,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,0,0.0,,,,1,0,0.0,4,2,0.5,,,,,,,,,,10,2,8,0.2,10,2,0.2,False
+2021,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,3,1.0,3,2,0.6667,7,2,0.2857,3,2,0.6667,,,,,,,,,,16,9,7,0.5625,13,7,0.5385,False
+2021,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,23,12,0.5217,21,10,0.4762,26,7,0.2692,13,7,0.5385,,,,,,,,,,83,36,47,0.4337,62,26,0.4194,False
+2021,68,Saint Louis University (main campus),Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,3,3,1.0,3,3,1.0,9,3,0.3333,2,1,0.5,,,,,,,,,,17,10,7,0.5882,14,7,0.5,False
+2021,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,6,0.375,9,7,0.7778,29,11,0.3793,13,6,0.4615,,,,,,,,,,67,30,37,0.4478,58,23,0.3966,False
+2021,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,57,21,0.3684,43,16,0.3721,46,18,0.3913,35,19,0.5429,,,,,,,,,,181,74,107,0.4088,138,58,0.4203,False
+2021,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,28,13,0.4643,17,10,0.5882,27,15,0.5556,18,10,0.5556,,,,,,,,,,90,48,42,0.5333,73,38,0.5205,False
+2021,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,3,0.75,3,3,1.0,7,3,0.4286,6,3,0.5,,,,,,,,,,20,12,8,0.6,17,9,0.5294,False
+2021,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,0,0.0,1,0,0.0,,,,,,,,,,,,,2,0,2,0.0,1,0,0.0,True
+2021,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,5,0.8333,5,5,1.0,9,5,0.5556,4,3,0.75,,,,,,,,,,24,18,6,0.75,19,13,0.6842,False
+2021,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,145,56,0.3862,98,48,0.4898,167,53,0.3174,86,59,0.686,,,,,,,,,,496,216,280,0.4355,398,168,0.4221,False
+2021,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,17,9,0.5294,11,8,0.7273,20,8,0.4,14,9,0.6429,,,,,,,,,,62,34,28,0.5484,51,26,0.5098,False
+2021,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,350,204,0.5829,260,205,0.7885,348,204,0.5862,281,190,0.6762,,,,,,,,,,1239,803,436,0.6481,979,598,0.6108,False
+2021,81,University of Iowa,Outside Illinois,IA,Outside Illinois,Public,Public,4-year / graduate,31,19,0.6129,26,22,0.8462,22,16,0.7273,24,22,0.9167,,,,,,,,,,103,79,24,0.767,77,57,0.7403,False
+2021,82,University of Michigan-Ann Arbor,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,1,1,1.0,1,1,1.0,2,2,1.0,7,4,0.5714,,,,,,,,,,11,8,3,0.7273,10,7,0.7,False
+2021,83,University of Missouri-Columbia,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,13,12,0.9231,13,12,0.9231,14,11,0.7857,13,10,0.7692,,,,,,,,,,53,45,8,0.8491,40,33,0.825,False
+2021,84,University of Missouri-St. Louis,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,3,1,0.3333,1,1,1.0,5,1,0.2,,,,,,,,,,,,,9,3,6,0.3333,8,2,0.25,True
+2021,85,University of Notre Dame,Outside Illinois,IN,Outside Illinois,Private,Private nonprofit,4-year / graduate,69,56,0.8116,50,47,0.94,83,53,0.6386,56,39,0.6964,,,,,,,,,,258,195,63,0.7558,208,148,0.7115,False
+2021,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,3,0.2143,2,2,1.0,19,5,0.2632,2,2,1.0,,,,,,,,,,37,12,25,0.3243,35,10,0.2857,False
+2021,87,University of Wisconsin-M (Madison or Milwaukee),Outside Illinois,WI,Outside Illinois,Public,Public,4-year / graduate,21,14,0.6667,10,9,0.9,19,14,0.7368,10,8,0.8,,,,,,,,,,60,45,15,0.75,50,36,0.72,False
+2021,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,13,6,0.4615,11,9,0.8182,13,6,0.4615,16,7,0.4375,,,,,,,,,,53,28,25,0.5283,42,19,0.4524,False
+2021,91,Western Michigan University,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,4,3,0.75,2,2,1.0,4,1,0.25,6,2,0.3333,,,,,,,,,,16,8,8,0.5,14,6,0.4286,False
+2022,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,13,0.8125,21,16,0.7619,17,7,0.4118,23,13,0.5652,,,,,,,,,,77,49,28,0.6364,56,33,0.5893,False
+2022,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,7,0.4375,11,5,0.4545,16,4,0.25,16,10,0.625,,,,,,,,,,59,26,33,0.4407,48,21,0.4375,False
+2022,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,2,0.5,2,0,0.0,4,3,0.75,4,3,0.75,,,,,,,,,,14,8,6,0.5714,12,8,0.6667,False
+2022,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,21,13,0.619,13,8,0.6154,31,12,0.3871,17,8,0.4706,,,,,,,,,,82,41,41,0.5,69,33,0.4783,False
+2022,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,2,0,0.0,4,1,0.25,2,0,0.0,6,2,0.3333,,,,,,,,,,14,3,11,0.2143,10,2,0.2,False
+2022,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,1,0.1429,1,1,1.0,5,1,0.2,3,2,0.6667,,,,,,,,,,16,5,11,0.3125,15,4,0.2667,False
+2022,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,205,89,0.4341,123,70,0.5691,211,75,0.3555,144,75,0.5208,,,,,,,,,,683,309,374,0.4524,560,239,0.4268,False
+2022,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,3,1,0.3333,1,0,0.0,3,2,0.6667,1,1,1.0,,,,,,,,,,8,4,4,0.5,7,4,0.5714,True
+2022,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,2,0.3333,3,2,0.6667,7,1,0.1429,10,0,0.0,,,,,,,,,,26,5,21,0.1923,23,3,0.1304,False
+2022,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,13,7,0.5385,12,8,0.6667,14,9,0.6429,12,6,0.5,,,,,,,,,,51,30,21,0.5882,39,22,0.5641,False
+2022,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,3,0.4286,9,6,0.6667,15,4,0.2667,7,4,0.5714,,,,,,,,,,38,17,21,0.4474,29,11,0.3793,False
+2022,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,10,4,0.4,5,3,0.6,8,1,0.125,12,6,0.5,,,,,,,,,,35,14,21,0.4,30,11,0.3667,False
+2022,24,Greenville University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,1,1,1.0,1,0,0.0,,,,,,,,,,,,,3,2,1,0.6667,2,1,0.5,True
+2022,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,1,1.0,,,,2,1,0.5,,,,,,,,,,3,2,1,0.6667,2,1,0.5,True
+2022,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,1,1,1.0,,,,2,2,1.0,,,,,,,,,,4,4,0,1.0,3,3,1.0,True
+2022,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,83,48,0.5783,68,39,0.5735,113,48,0.4248,73,47,0.6438,,,,,,,,,,337,182,155,0.5401,269,143,0.5316,False
+2022,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,23,14,0.6087,8,6,0.75,17,11,0.6471,23,10,0.4348,,,,,,,,,,71,41,30,0.5775,63,35,0.5556,False
+2022,31,Indiana University Bloomington,Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,101,77,0.7624,74,69,0.9324,103,78,0.7573,93,65,0.6989,,,,,,,,,,371,289,82,0.779,297,220,0.7407,False
+2022,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,3,2,0.6667,2,2,1.0,,,,,,,,,,5,4,1,0.8,5,4,0.8,True
+2022,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,10,4,0.4,3,3,1.0,19,7,0.3684,5,4,0.8,,,,,,,,,,37,18,19,0.4865,34,15,0.4412,False
+2022,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,3,2,0.6667,1,1,1.0,6,3,0.5,,,,,,,,,,15,9,6,0.6,12,7,0.5833,False
+2022,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,12,7,0.5833,14,3,0.2143,10,4,0.4,,,,,,,,,,39,16,23,0.4103,27,9,0.3333,False
+2022,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,74,46,0.6216,51,37,0.7255,78,38,0.4872,58,44,0.7586,,,,,,,,,,261,165,96,0.6322,210,128,0.6095,False
+2022,44,MacMurray College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,2,0,0.0,1,0,0.0,1,1,1.0,,,,,,,,,,4,1,3,0.25,2,1,0.5,True
+2022,45,Marquette University,Outside Illinois,WI,Outside Illinois,Private,Private nonprofit,4-year / graduate,9,4,0.4444,16,11,0.6875,13,8,0.6154,9,7,0.7778,,,,,,,,,,47,30,17,0.6383,31,19,0.6129,False
+2022,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,1,0.2,2,1,0.5,3,0,0.0,2,1,0.5,,,,,,,,,,12,3,9,0.25,10,2,0.2,False
+2022,48,Michigan State University,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,13,6,0.4615,8,6,0.75,7,4,0.5714,9,6,0.6667,,,,,,,,,,37,22,15,0.5946,29,16,0.5517,False
+2022,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,9,3,0.3333,7,4,0.5714,11,4,0.3636,4,1,0.25,,,,,,,,,,31,12,19,0.3871,24,8,0.3333,False
+2022,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,1,1,1.0,,,,,,,,,,,,,3,1,2,0.3333,2,1,0.5,True
+2022,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,9,0.6,11,6,0.5455,34,10,0.2941,16,9,0.5625,,,,,,,,,,76,34,42,0.4474,65,28,0.4308,False
+2022,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,7,4,0.5714,4,2,0.5,2,1,0.5,,,,,,,,,,18,10,8,0.5556,11,6,0.5455,False
+2022,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,31,11,0.3548,15,5,0.3333,24,5,0.2083,11,7,0.6364,,,,,,,,,,81,28,53,0.3457,66,23,0.3485,False
+2022,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,100,53,0.53,96,62,0.6458,137,54,0.3942,115,69,0.6,,,,,,,,,,448,238,210,0.5312,352,176,0.5,False
+2022,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,1,1,1.0,3,1,0.3333,2,2,1.0,,,,,,,,,,9,6,3,0.6667,8,5,0.625,True
+2022,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,2,0.5,6,4,0.6667,6,4,0.6667,2,2,1.0,,,,,,,,,,18,12,6,0.6667,12,8,0.6667,False
+2022,63,Purdue University (main campus),Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,16,8,0.5,18,10,0.5556,19,5,0.2632,18,6,0.3333,,,,,,,,,,71,29,42,0.4085,53,19,0.3585,False
+2022,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,3,0.75,2,2,1.0,2,1,0.5,2,2,1.0,,,,,,,,,,10,8,2,0.8,8,6,0.75,False
+2022,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,1,0.1429,1,0,0.0,1,0,0.0,1,0,0.0,,,,,,,,,,10,1,9,0.1,9,1,0.1111,False
+2022,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,1,0.25,2,1,0.5,8,1,0.125,3,3,1.0,,,,,,,,,,17,6,11,0.3529,15,5,0.3333,False
+2022,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,3,0.2143,13,6,0.4615,27,7,0.2593,14,4,0.2857,,,,,,,,,,68,20,48,0.2941,55,14,0.2545,False
+2022,68,Saint Louis University (main campus),Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,2,2,1.0,2,2,1.0,4,2,0.5,5,4,0.8,,,,,,,,,,13,10,3,0.7692,11,8,0.7273,False
+2022,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,7,0.4667,9,8,0.8889,16,8,0.5,9,7,0.7778,,,,,,,,,,49,30,19,0.6122,40,22,0.55,False
+2022,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,46,19,0.413,35,19,0.5429,49,17,0.3469,41,25,0.6098,,,,,,,,,,171,80,91,0.4678,136,61,0.4485,False
+2022,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,23,10,0.4348,11,8,0.7273,14,5,0.3571,10,8,0.8,,,,,,,,,,58,31,27,0.5345,47,23,0.4894,False
+2022,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,2,1.0,2,2,1.0,3,2,0.6667,3,1,0.3333,,,,,,,,,,10,7,3,0.7,8,5,0.625,False
+2022,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,1,1,1.0,1,1,1.0,,,,,,,,,,,,,3,3,0,1.0,2,2,1.0,True
+2022,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,1,0.3333,2,2,1.0,4,2,0.5,2,2,1.0,,,,,,,,,,11,7,4,0.6364,9,5,0.5556,False
+2022,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,109,37,0.3394,83,42,0.506,141,42,0.2979,87,38,0.4368,,,,,,,,,,420,159,261,0.3786,337,117,0.3472,False
+2022,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,12,7,0.5833,15,7,0.4667,24,5,0.2083,13,6,0.4615,,,,,,,,,,64,25,39,0.3906,49,18,0.3673,False
+2022,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,303,190,0.6271,219,189,0.863,296,176,0.5946,291,195,0.6701,,,,,,,,,,1109,750,359,0.6763,890,561,0.6303,False
+2022,81,University of Iowa,Outside Illinois,IA,Outside Illinois,Public,Public,4-year / graduate,30,19,0.6333,16,13,0.8125,35,20,0.5714,23,17,0.7391,,,,,,,,,,104,69,35,0.6635,88,56,0.6364,False
+2022,82,University of Michigan-Ann Arbor,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,,,,1,1,1.0,,,,,,,,,,,,,,,,1,1,0,1.0,0,0,,True
+2022,83,University of Missouri-Columbia,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,9,7,0.7778,8,8,1.0,14,8,0.5714,9,7,0.7778,,,,,,,,,,40,30,10,0.75,32,22,0.6875,False
+2022,84,University of Missouri-St. Louis,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,3,2,0.6667,,,,2,2,1.0,2,1,0.5,,,,,,,,,,7,5,2,0.7143,7,5,0.7143,True
+2022,85,University of Notre Dame,Outside Illinois,IN,Outside Illinois,Private,Private nonprofit,4-year / graduate,49,34,0.6939,33,31,0.9394,60,35,0.5833,45,34,0.7556,,,,,,,,,,187,134,53,0.7166,154,103,0.6688,False
+2022,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,6,0.4286,10,5,0.5,10,6,0.6,11,7,0.6364,,,,,,,,,,45,24,21,0.5333,35,19,0.5429,False
+2022,87,University of Wisconsin-M (Madison or Milwaukee),Outside Illinois,WI,Outside Illinois,Public,Public,4-year / graduate,24,16,0.6667,20,20,1.0,23,17,0.7391,24,20,0.8333,,,,,,,,,,91,73,18,0.8022,71,53,0.7465,False
+2022,88,Washington University in St. Louis,Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,4,3,0.75,2,2,1.0,4,4,1.0,3,3,1.0,,,,,,,,,,13,12,1,0.9231,11,10,0.9091,False
+2022,89,Webster University,Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,2,0,0.0,1,0,0.0,,,,,,,,,,5,0,5,0.0,4,0,0.0,True
+2022,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,7,6,0.8571,7,5,0.7143,13,9,0.6923,15,8,0.5333,,,,,,,,,,42,28,14,0.6667,35,23,0.6571,False
+2022,91,Western Michigan University,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,9,4,0.4444,2,1,0.5,8,6,0.75,2,1,0.5,,,,,,,,,,21,12,9,0.5714,19,11,0.5789,False
+2023,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,3,0.3,28,11,0.3929,15,5,0.3333,12,5,0.4167,,,,,,,,,,65,24,41,0.3692,37,13,0.3514,False
+2023,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,8,0.5,23,8,0.3478,19,8,0.4211,7,5,0.7143,,,,,,,,,,65,29,36,0.4462,42,21,0.5,False
+2023,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,2,0.4,18,4,0.2222,15,3,0.2,8,2,0.25,,,,,,,,,,46,11,35,0.2391,28,7,0.25,False
+2023,6,Blackburn College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,,,,1,1,1.0,,,,,,,,,,1,1,0,1.0,1,1,1.0,True
+2023,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,51,20,0.3922,50,33,0.66,25,15,0.6,29,20,0.6897,,,,,,,,,,155,88,67,0.5677,105,55,0.5238,False
+2023,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,7,3,0.4286,5,2,0.4,5,2,0.4,,,,,,,,,,,,,17,7,10,0.4118,12,5,0.4167,False
+2023,10,City Colleges of Chicago,Illinois,IL,Illinois public,Public,Public,2-year,,,,,,,,,,1,0,0.0,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2023,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,1,0.25,6,1,0.1667,5,1,0.2,,,,,,,,,,,,,15,3,12,0.2,9,2,0.2222,False
+2023,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,173,70,0.4046,323,128,0.3963,191,60,0.3141,116,62,0.5345,,,,,,,,,,803,320,483,0.3985,480,192,0.4,False
+2023,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,2,1,0.5,8,1,0.125,,,,3,1,0.3333,,,,,,,,,,13,3,10,0.2308,5,2,0.4,False
+2023,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,3,0.5,18,5,0.2778,3,3,1.0,5,2,0.4,,,,,,,,,,32,13,19,0.4062,14,8,0.5714,False
+2023,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,14,8,0.5714,27,9,0.3333,12,5,0.4167,11,7,0.6364,,,,,,,,,,64,29,35,0.4531,37,20,0.5405,False
+2023,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,11,5,0.4545,16,8,0.5,14,6,0.4286,10,6,0.6,,,,,,,,,,51,25,26,0.4902,35,17,0.4857,False
+2023,22,Eureka College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,0,0.0,,,,,,,,,,,,,,,,2,0,2,0.0,1,0,0.0,True
+2023,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,14,5,0.3571,13,6,0.4615,12,3,0.25,7,1,0.1429,,,,,,,,,,46,15,31,0.3261,33,9,0.2727,False
+2023,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,2,0,0.0,,,,1,1,1.0,,,,,,,,,,4,1,3,0.25,2,1,0.5,True
+2023,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,2,0,0.0,2,1,0.5,,,,,,,,,,,,,4,1,3,0.25,2,1,0.5,True
+2023,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,94,44,0.4681,158,76,0.481,83,30,0.3614,53,32,0.6038,,,,,,,,,,388,182,206,0.4691,230,106,0.4609,False
+2023,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,5,0.3125,31,18,0.5806,19,10,0.5263,19,7,0.3684,,,,,,,,,,85,40,45,0.4706,54,22,0.4074,False
+2023,31,Indiana University Bloomington,Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,143,87,0.6084,187,162,0.8663,115,75,0.6522,109,74,0.6789,,,,,,,,,,554,398,156,0.7184,367,236,0.6431,False
+2023,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,3,1,0.3333,1,1,1.0,1,0,0.0,,,,,,,,,,7,3,4,0.4286,4,2,0.5,True
+2023,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,18,2,0.1111,30,7,0.2333,8,2,0.25,9,3,0.3333,,,,,,,,,,65,14,51,0.2154,35,7,0.2,False
+2023,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,2,0.2857,9,4,0.4444,10,3,0.3,5,1,0.2,,,,,,,,,,31,10,21,0.3226,22,6,0.2727,False
+2023,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,18,5,0.2778,25,7,0.28,15,6,0.4,10,4,0.4,,,,,,,,,,68,22,46,0.3235,43,15,0.3488,False
+2023,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,61,32,0.5246,98,52,0.5306,64,24,0.375,41,20,0.4878,,,,,,,,,,264,128,136,0.4848,166,76,0.4578,False
+2023,44,MacMurray College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,1,1,1.0,2,1,0.5,,,,,,,,,,,,,3,2,1,0.6667,2,1,0.5,True
+2023,45,Marquette University,Outside Illinois,WI,Outside Illinois,Private,Private nonprofit,4-year / graduate,25,14,0.56,34,20,0.5882,17,11,0.6471,14,8,0.5714,,,,,,,,,,90,53,37,0.5889,56,33,0.5893,False
+2023,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,0,0.0,6,1,0.1667,2,1,0.5,3,2,0.6667,,,,,,,,,,15,4,11,0.2667,9,3,0.3333,False
+2023,48,Michigan State University,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,7,5,0.7143,16,10,0.625,13,7,0.5385,8,5,0.625,,,,,,,,,,44,27,17,0.6136,28,17,0.6071,False
+2023,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,3,1.0,8,5,0.625,3,2,0.6667,4,4,1.0,,,,,,,,,,18,14,4,0.7778,10,9,0.9,False
+2023,53,Moraine Valley Community College,Illinois,IL,Illinois public,Public,Public,2-year,,,,,,,2,0,0.0,,,,,,,,,,,,,2,0,2,0.0,2,0,0.0,True
+2023,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,24,10,0.4167,40,19,0.475,28,9,0.3214,19,11,0.5789,,,,,,,,,,111,49,62,0.4414,71,30,0.4225,False
+2023,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,10,4,0.4,1,0,0.0,3,3,1.0,,,,,,,,,,17,9,8,0.5294,7,5,0.7143,False
+2023,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,24,9,0.375,36,18,0.5,40,13,0.325,19,11,0.5789,,,,,,,,,,119,51,68,0.4286,83,33,0.3976,False
+2023,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,103,47,0.4563,184,84,0.4565,88,35,0.3977,88,54,0.6136,,,,,,,,,,463,220,243,0.4752,279,136,0.4875,False
+2023,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,4,4,1.0,1,1,1.0,2,1,0.5,,,,,,,,,,10,8,2,0.8,6,4,0.6667,False
+2023,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,6,5,0.8333,7,5,0.7143,3,2,0.6667,6,4,0.6667,,,,,,,,,,22,16,6,0.7273,15,11,0.7333,False
+2023,63,Purdue University (main campus),Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,19,10,0.5263,36,16,0.4444,24,12,0.5,14,11,0.7857,,,,,,,,,,93,49,44,0.5269,57,33,0.5789,False
+2023,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,6,1,0.1667,3,1,0.3333,1,1,1.0,,,,,,,,,,11,3,8,0.2727,5,2,0.4,False
+2023,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,2,0.4,3,1,0.3333,4,1,0.25,2,1,0.5,,,,,,,,,,14,5,9,0.3571,11,4,0.3636,False
+2023,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,1,0.25,4,0,0.0,2,0,0.0,,,,,,,,,,,,,10,1,9,0.1,6,1,0.1667,False
+2023,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,27,5,0.1852,44,12,0.2727,21,2,0.0952,17,5,0.2941,,,,,,,,,,109,24,85,0.2202,65,12,0.1846,False
+2023,68,Saint Louis University (main campus),Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,3,2,0.6667,6,4,0.6667,4,2,0.5,3,2,0.6667,,,,,,,,,,16,10,6,0.625,10,6,0.6,False
+2023,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,17,7,0.4118,21,7,0.3333,15,3,0.2,11,7,0.6364,,,,,,,,,,64,24,40,0.375,43,17,0.3953,False
+2023,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,40,16,0.4,66,19,0.2879,31,13,0.4194,24,14,0.5833,,,,,,,,,,161,62,99,0.3851,95,43,0.4526,False
+2023,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,13,10,0.7692,32,18,0.5625,17,9,0.5294,14,8,0.5714,,,,,,,,,,76,45,31,0.5921,44,27,0.6136,False
+2023,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,7,3,0.4286,,,,2,1,0.5,,,,,,,,,,10,5,5,0.5,3,2,0.6667,False
+2023,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,1,1,1.0,1,0,0.0,1,1,1.0,,,,,,,,,,4,2,2,0.5,3,1,0.3333,True
+2023,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,3,0.75,4,2,0.5,2,2,1.0,4,3,0.75,,,,,,,,,,14,10,4,0.7143,10,8,0.8,False
+2023,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,93,39,0.4194,197,70,0.3553,139,37,0.2662,100,40,0.4,,,,,,,,,,529,186,343,0.3516,332,116,0.3494,False
+2023,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,18,8,0.4444,36,17,0.4722,16,6,0.375,18,9,0.5,,,,,,,,,,88,40,48,0.4545,52,23,0.4423,False
+2023,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,405,213,0.5259,533,371,0.6961,340,180,0.5294,294,181,0.6156,,,,,,,,,,1572,945,627,0.6011,1039,574,0.5525,False
+2023,81,University of Iowa,Outside Illinois,IA,Outside Illinois,Public,Public,4-year / graduate,51,30,0.5882,66,47,0.7121,46,31,0.6739,35,28,0.8,,,,,,,,,,198,136,62,0.6869,132,89,0.6742,False
+2023,82,University of Michigan-Ann Arbor,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,10,3,0.3,13,7,0.5385,9,7,0.7778,9,5,0.5556,,,,,,,,,,41,22,19,0.5366,28,15,0.5357,False
+2023,83,University of Missouri-Columbia,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,,,,5,1,0.2,,,,,,,,,,,,,,,,5,1,4,0.2,0,0,,True
+2023,84,University of Missouri-St. Louis,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,48,34,0.7083,64,55,0.8594,44,30,0.6818,54,32,0.5926,,,,,,,,,,210,151,59,0.719,146,96,0.6575,False
+2023,85,University of Notre Dame,Outside Illinois,IN,Outside Illinois,Private,Private nonprofit,4-year / graduate,23,13,0.5652,36,28,0.7778,18,11,0.6111,14,10,0.7143,,,,,,,,,,91,62,29,0.6813,55,34,0.6182,False
+2023,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,3,0.4286,12,7,0.5833,6,3,0.5,8,2,0.25,,,,,,,,,,33,15,18,0.4545,21,8,0.381,False
+2023,87,University of Wisconsin-M (Madison or Milwaukee),Outside Illinois,WI,Outside Illinois,Public,Public,4-year / graduate,2,2,1.0,5,5,1.0,,,,2,1,0.5,,,,,,,,,,9,8,1,0.8889,4,3,0.75,True
+2023,88,Washington University in St. Louis,Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,2,0,0.0,1,0,0.0,2,1,0.5,2,1,0.5,,,,,,,,,,7,2,5,0.2857,6,2,0.3333,True
+2023,89,Webster University,Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,5,4,0.8,15,9,0.6,5,2,0.4,8,5,0.625,,,,,,,,,,33,20,13,0.6061,18,11,0.6111,False
+2023,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,10,4,0.4,13,6,0.4615,5,2,0.4,6,4,0.6667,,,,,,,,,,34,16,18,0.4706,21,10,0.4762,False
+2023,92,Wheaton College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,2,1,0.5,,,,,,,,,,,,,,,,3,2,1,0.6667,1,1,1.0,True
+2024,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,20,8,0.4,,,,24,9,0.375,14,10,0.7143,2,1,0.5,6,3,0.5,1,1,1.0,67,32,35,0.4776,58,27,0.4655,False
+2024,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,6,0.75,,,,11,5,0.4545,10,8,0.8,,,,3,3,1.0,3,2,0.6667,35,24,11,0.6857,29,19,0.6552,False
+2024,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,4,0.4,,,,8,2,0.25,9,5,0.5556,7,1,0.1429,1,1,1.0,1,1,1.0,36,14,22,0.3889,27,11,0.4074,False
+2024,6,Blackburn College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,2,1.0,,,,1,1,1.0,,,,1,1,1.0,,,,1,1,1.0,5,5,0,1.0,3,3,1.0,True
+2024,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,18,11,0.6111,,,,17,9,0.5294,21,10,0.4762,3,0,0.0,2,1,0.5,9,3,0.3333,70,34,36,0.4857,56,30,0.5357,False
+2024,8,Carl Sandburg College,Illinois,IL,Illinois public,Public,Public,2-year,1,1,1.0,,,,1,1,1.0,1,1,1.0,,,,1,1,1.0,,,,4,4,0,1.0,3,3,1.0,True
+2024,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,3,0,0.0,,,,4,1,0.25,2,0,0.0,,,,,,,1,0,0.0,10,1,9,0.1,9,1,0.1111,False
+2024,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,,,,2,0,0.0,,,,,,,,,,,,,3,0,3,0.0,3,0,0.0,True
+2024,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,105,46,0.4381,1,0,0.0,148,40,0.2703,107,58,0.5421,21,1,0.0476,28,12,0.4286,28,22,0.7857,438,179,259,0.4087,360,144,0.4,False
+2024,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,1,1,1.0,,,,,,,,,,,,,,,,,,,1,1,0,1.0,1,1,1.0,True
+2024,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,2,0.4,,,,10,3,0.3,11,7,0.6364,,,,1,1,1.0,3,2,0.6667,30,15,15,0.5,26,12,0.4615,False
+2024,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,11,4,0.3636,,,,10,3,0.3,8,5,0.625,3,1,0.3333,1,1,1.0,2,2,1.0,35,16,19,0.4571,29,12,0.4138,False
+2024,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,4,0.5714,,,,12,1,0.0833,5,1,0.2,1,0,0.0,2,1,0.5,1,1,1.0,28,8,20,0.2857,24,6,0.25,False
+2024,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,4,2,0.5,,,,12,4,0.3333,13,8,0.6154,,,,1,1,1.0,3,3,1.0,33,18,15,0.5455,29,14,0.4828,False
+2024,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,,,,,,,1,0,0.0,,,,,,,1,0,1,0.0,0,0,,True
+2024,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,,,,,,,1,1,1.0,,,,,,,1,1,0,1.0,0,0,,True
+2024,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,59,28,0.4746,1,0,0.0,73,27,0.3699,48,33,0.6875,6,2,0.3333,6,5,0.8333,11,10,0.9091,204,105,99,0.5147,180,88,0.4889,False
+2024,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,15,6,0.4,,,,16,6,0.375,17,8,0.4706,4,0,0.0,1,1,1.0,4,3,0.75,57,24,33,0.4211,48,20,0.4167,False
+2024,31,Indiana University Bloomington,Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,121,82,0.6777,,,,131,82,0.626,104,80,0.7692,21,14,0.6667,28,27,0.9643,16,14,0.875,421,299,122,0.7102,356,244,0.6854,False
+2024,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,,,,,,,,,,1,0,0.0,,,,1,0,1,0.0,0,0,,True
+2024,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,7,4,0.5714,,,,8,0,0.0,7,4,0.5714,1,0,0.0,,,,3,1,0.3333,26,9,17,0.3462,22,8,0.3636,False
+2024,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,1,0.25,,,,6,1,0.1667,6,2,0.3333,2,1,0.5,,,,3,1,0.3333,21,6,15,0.2857,16,4,0.25,False
+2024,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,4,0.25,,,,11,3,0.2727,11,5,0.4545,2,0,0.0,2,2,1.0,5,5,1.0,47,19,28,0.4043,38,12,0.3158,False
+2024,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,34,17,0.5,,,,46,16,0.3478,35,25,0.7143,4,2,0.5,9,6,0.6667,5,3,0.6,133,69,64,0.5188,115,58,0.5043,False
+2024,45,Marquette University,Outside Illinois,WI,Outside Illinois,Private,Private nonprofit,4-year / graduate,11,4,0.3636,,,,10,2,0.2,13,6,0.4615,3,0,0.0,4,3,0.75,,,,41,15,26,0.3659,34,12,0.3529,False
+2024,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,0,0.0,,,,3,1,0.3333,2,1,0.5,1,0,0.0,,,,,,,9,2,7,0.2222,8,2,0.25,True
+2024,48,Michigan State University,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,15,9,0.6,,,,14,4,0.2857,8,5,0.625,1,0,0.0,2,2,1.0,4,2,0.5,44,22,22,0.5,37,18,0.4865,False
+2024,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,,,,5,3,0.6,2,2,1.0,2,1,0.5,,,,,,,12,8,4,0.6667,10,7,0.7,False
+2024,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,4,2,0.5,,,,,,,,,,,,,4,2,2,0.5,4,2,0.5,True
+2024,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,7,0.5,,,,15,5,0.3333,16,12,0.75,2,1,0.5,4,2,0.5,7,4,0.5714,58,31,27,0.5345,45,24,0.5333,False
+2024,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,0,0.0,,,,3,1,0.3333,1,0,0.0,1,0,0.0,,,,,,,7,1,6,0.1429,6,1,0.1667,True
+2024,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,17,4,0.2353,,,,20,6,0.3,14,8,0.5714,,,,,,,3,1,0.3333,54,19,35,0.3519,51,18,0.3529,False
+2024,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,64,32,0.5,,,,84,33,0.3929,61,35,0.5738,14,3,0.2143,13,7,0.5385,14,11,0.7857,250,121,129,0.484,209,100,0.4785,False
+2024,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,2,0.5,,,,3,1,0.3333,2,1,0.5,,,,,,,1,1,1.0,10,5,5,0.5,9,4,0.4444,False
+2024,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,1,0.25,,,,2,0,0.0,3,3,1.0,,,,1,1,1.0,,,,10,5,5,0.5,9,4,0.4444,False
+2024,63,Purdue University (main campus),Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,21,8,0.381,,,,23,3,0.1304,15,10,0.6667,4,1,0.25,6,3,0.5,3,2,0.6667,72,27,45,0.375,59,21,0.3559,False
+2024,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,,,,1,1,1.0,2,0,0.0,1,0,0.0,1,1,1.0,,,,7,3,4,0.4286,5,2,0.4,True
+2024,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,0,0.0,,,,3,2,0.6667,,,,,,,,,,,,,5,2,3,0.4,5,2,0.4,True
+2024,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,,,,3,1,0.3333,3,1,0.3333,,,,1,1,1.0,3,2,0.6667,11,5,6,0.4545,7,2,0.2857,False
+2024,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,1,0.0625,,,,15,2,0.1333,10,4,0.4,1,0,0.0,4,1,0.25,3,1,0.3333,49,9,40,0.1837,41,7,0.1707,False
+2024,68,Saint Louis University (main campus),Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,3,1,0.3333,,,,5,1,0.2,5,3,0.6,,,,1,1,1.0,1,0,0.0,15,6,9,0.4,13,5,0.3846,False
+2024,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,1,0.2,,,,13,2,0.1538,5,3,0.6,3,0,0.0,,,,3,3,1.0,29,9,20,0.3103,23,6,0.2609,False
+2024,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,10,4,0.4,,,,20,5,0.25,14,8,0.5714,2,1,0.5,7,4,0.5714,9,6,0.6667,62,28,34,0.4516,44,17,0.3864,False
+2024,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,11,5,0.4545,,,,18,7,0.3889,19,11,0.5789,2,1,0.5,2,1,0.5,5,2,0.4,57,27,30,0.4737,48,23,0.4792,False
+2024,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,3,1,0.3333,2,2,1.0,,,,,,,,,,5,3,2,0.6,5,3,0.6,True
+2024,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,1,0,0.0,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2024,76,Triton College,Illinois,IL,Illinois public,Public,Public,2-year,1,1,1.0,,,,1,1,1.0,,,,1,1,1.0,,,,,,,3,3,0,1.0,2,2,1.0,True
+2024,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,2,2,1.0,2,1,0.5,1,1,1.0,,,,,,,6,5,1,0.8333,5,4,0.8,True
+2024,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,87,33,0.3793,1,0,0.0,107,28,0.2617,73,38,0.5205,11,4,0.3636,14,8,0.5714,25,16,0.64,318,127,191,0.3994,267,99,0.3708,False
+2024,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,15,7,0.4667,,,,13,5,0.3846,12,5,0.4167,1,0,0.0,3,0,0.0,2,2,1.0,46,19,27,0.413,40,17,0.425,False
+2024,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,223,133,0.5964,1,0,0.0,275,126,0.4582,238,166,0.6975,26,13,0.5,41,32,0.7805,40,33,0.825,844,503,341,0.596,736,425,0.5774,False
+2024,81,University of Iowa,Outside Illinois,IA,Outside Illinois,Public,Public,4-year / graduate,27,19,0.7037,,,,37,19,0.5135,24,20,0.8333,14,7,0.5,3,3,1.0,5,5,1.0,110,73,37,0.6636,88,58,0.6591,False
+2024,83,University of Missouri-Columbia,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,11,3,0.2727,,,,11,4,0.3636,11,9,0.8182,1,0,0.0,3,2,0.6667,4,3,0.75,41,21,20,0.5122,33,16,0.4848,False
+2024,84,University of Missouri-St. Louis,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,,,,,,,1,0,0.0,1,1,1.0,,,,,,,1,1,1.0,3,2,1,0.6667,2,1,0.5,True
+2024,85,University of Notre Dame,Outside Illinois,IN,Outside Illinois,Private,Private nonprofit,4-year / graduate,21,18,0.8571,,,,28,20,0.7143,33,26,0.7879,6,3,0.5,5,3,0.6,2,2,1.0,95,72,23,0.7579,82,64,0.7805,False
+2024,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,2,0.4,,,,2,0,0.0,5,3,0.6,1,0,0.0,1,1,1.0,,,,14,6,8,0.4286,12,5,0.4167,False
+2024,87,University of Wisconsin-M (Madison or Milwaukee),Outside Illinois,WI,Outside Illinois,Public,Public,4-year / graduate,26,20,0.7692,,,,50,34,0.68,21,17,0.8095,3,2,0.6667,5,5,1.0,3,2,0.6667,108,80,28,0.7407,97,71,0.732,False
+2024,88,Washington University in St. Louis,Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,3,2,0.6667,,,,2,1,0.5,2,1,0.5,,,,1,1,1.0,,,,8,5,3,0.625,7,4,0.5714,True
+2024,89,Webster University,Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,,,,,,,,,,,,,1,1,1.0,2,2,0,1.0,1,1,1.0,True
+2024,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,5,4,0.8,,,,6,4,0.6667,5,4,0.8,,,,,,,2,2,1.0,18,14,4,0.7778,16,12,0.75,False
+2024,91,Western Michigan University,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,2,2,1.0,,,,7,1,0.1429,5,3,0.6,,,,,,,1,0,0.0,15,6,9,0.4,14,6,0.4286,False
+2025,1,Augustana College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,18,13,0.7222,,,,24,7,0.2917,7,5,0.7143,4,0,0.0,,,,4,3,0.75,57,28,29,0.4912,49,25,0.5102,False
+2025,2,Aurora University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,16,5,0.3125,,,,27,10,0.3704,11,6,0.5455,2,1,0.5,3,3,1.0,5,4,0.8,64,29,35,0.4531,54,21,0.3889,False
+2025,4,Benedictine University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,10,5,0.5,,,,11,4,0.3636,5,2,0.4,2,1,0.5,3,3,1.0,3,2,0.6667,34,17,17,0.5,26,11,0.4231,False
+2025,7,Bradley University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,6,0.4286,,,,26,7,0.2692,11,8,0.7273,4,0,0.0,,,,11,5,0.4545,66,26,40,0.3939,51,21,0.4118,False
+2025,9,Chicago State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,,,,,,,2,1,0.5,2,2,1.0,,,,,,,4,0,0.0,8,3,5,0.375,4,3,0.75,True
+2025,14,Concordia University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,1,0.3333,,,,1,1,1.0,1,1,1.0,,,,1,1,1.0,,,,6,4,2,0.6667,5,3,0.6,True
+2025,16,DePaul University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,198,69,0.3485,,,,219,84,0.3836,140,71,0.5071,8,4,0.5,35,22,0.6286,75,57,0.76,675,307,368,0.4548,557,224,0.4022,False
+2025,17,DeVry University,Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,,,,,,,2,0,0.0,1,1,1.0,1,0,0.0,,,,1,1,1.0,5,2,3,0.4,3,1,0.3333,True
+2025,18,Dominican University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,9,4,0.4444,,,,8,2,0.25,6,4,0.6667,,,,2,1,0.5,5,2,0.4,30,13,17,0.4333,23,10,0.4348,False
+2025,19,Eastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,13,5,0.3846,,,,19,7,0.3684,18,8,0.4444,3,1,0.3333,1,1,1.0,5,3,0.6,59,25,34,0.4237,50,20,0.4,False
+2025,21,Elmhurst University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,7,4,0.5714,,,,20,10,0.5,8,6,0.75,2,2,1.0,1,0,0.0,5,4,0.8,43,26,17,0.6047,35,20,0.5714,False
+2025,22,Eureka College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,1,1,1.0,,,,,,,,,,,,,1,1,0,1.0,1,1,1.0,True
+2025,23,Governors State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,7,3,0.4286,,,,15,6,0.4,2,1,0.5,4,2,0.5,1,1,1.0,4,2,0.5,33,15,18,0.4545,24,10,0.4167,False
+2025,27,Illinois College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,2,0,0.0,4,1,0.25,,,,,,,1,1,1.0,7,2,5,0.2857,6,1,0.1667,True
+2025,28,Illinois Institute of Technology,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,3,1,0.3333,,,,,,,,,,,,,3,1,2,0.3333,3,1,0.3333,True
+2025,29,Illinois State University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,81,41,0.5062,1,1,1.0,120,44,0.3667,66,45,0.6818,6,3,0.5,13,7,0.5385,40,26,0.65,327,167,160,0.5107,267,130,0.4869,False
+2025,30,Illinois Wesleyan University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,10,0.7143,,,,27,11,0.4074,16,8,0.5,2,0,0.0,5,4,0.8,8,8,1.0,72,41,31,0.5694,57,29,0.5088,False
+2025,31,Indiana University Bloomington,Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,139,97,0.6978,,,,198,117,0.5909,145,98,0.6759,9,6,0.6667,37,32,0.8649,44,42,0.9545,572,392,180,0.6853,482,312,0.6473,False
+2025,33,Judson University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,0,0.0,,,,1,1,1.0,1,0,0.0,,,,,,,,,,3,1,2,0.3333,3,1,0.3333,True
+2025,34,Keller Graduate School of Management (DeVry),Illinois,IL,Illinois private,Private,Private for-profit,4-year / graduate,2,1,0.5,,,,12,3,0.25,10,4,0.4,1,0,0.0,,,,8,6,0.75,33,14,19,0.4242,24,8,0.3333,False
+2025,36,Lake Forest College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,2,1.0,,,,4,0,0.0,6,1,0.1667,,,,2,2,1.0,1,0,0.0,15,5,10,0.3333,12,3,0.25,False
+2025,38,Lewis University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,14,6,0.4286,,,,14,4,0.2857,13,7,0.5385,,,,,,,5,4,0.8,46,21,25,0.4565,41,17,0.4146,False
+2025,42,Loyola University Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,39,20,0.5128,,,,65,27,0.4154,37,20,0.5405,4,0,0.0,12,9,0.75,11,8,0.7273,168,84,84,0.5,141,67,0.4752,False
+2025,45,Marquette University,Outside Illinois,WI,Outside Illinois,Private,Private nonprofit,4-year / graduate,10,6,0.6,,,,20,5,0.25,14,7,0.5,,,,3,3,1.0,4,2,0.5,51,23,28,0.451,44,18,0.4091,False
+2025,47,McKendree University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,6,1,0.1667,1,1,1.0,,,,1,1,1.0,1,1,1.0,10,5,5,0.5,8,3,0.375,False
+2025,48,Michigan State University,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,23,12,0.5217,,,,25,12,0.48,11,10,0.9091,1,1,1.0,11,7,0.6364,5,4,0.8,76,46,30,0.6053,59,34,0.5763,False
+2025,50,Millikin University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,0,0.0,,,,2,0,0.0,3,2,0.6667,,,,,,,,,,8,2,6,0.25,8,2,0.25,True
+2025,51,Monmouth College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,3,1,0.3333,2,2,1.0,2,1,0.5,,,,,,,7,4,3,0.5714,5,3,0.6,True
+2025,54,North Central College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,8,5,0.625,,,,24,9,0.375,10,4,0.4,,,,2,1,0.5,5,3,0.6,49,22,27,0.449,42,18,0.4286,False
+2025,55,North Park University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,6,1,0.1667,1,0,0.0,,,,,,,,,,7,1,6,0.1429,7,1,0.1429,True
+2025,56,Northeastern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,20,6,0.3,,,,27,7,0.2593,12,7,0.5833,1,0,0.0,,,,11,8,0.7273,71,28,43,0.3944,59,20,0.339,False
+2025,58,Northern Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,90,30,0.3333,,,,143,43,0.3007,76,33,0.4342,9,0,0.0,35,17,0.4857,26,20,0.7692,379,143,236,0.3773,309,106,0.343,False
+2025,59,Northwestern University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,,,,3,1,0.3333,1,1,1.0,,,,,,,1,1,1.0,7,4,3,0.5714,6,3,0.5,True
+2025,61,Olivet Nazarene University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,12,3,0.25,,,,10,2,0.2,2,1,0.5,1,1,1.0,2,0,0.0,1,1,1.0,28,8,20,0.2857,24,6,0.25,False
+2025,63,Purdue University (main campus),Outside Illinois,IN,Outside Illinois,Public,Public,4-year / graduate,38,19,0.5,,,,38,21,0.5526,17,10,0.5882,2,1,0.5,4,3,0.75,8,5,0.625,107,59,48,0.5514,93,50,0.5376,False
+2025,64,Quincy University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,2,0.6667,,,,3,2,0.6667,3,1,0.3333,,,,4,2,0.5,1,1,1.0,14,8,6,0.5714,9,5,0.5556,False
+2025,65,Robert Morris University Illinois,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,2,1,0.5,,,,5,0,0.0,1,0,0.0,,,,,,,2,2,1.0,10,3,7,0.3,8,1,0.125,False
+2025,66,Rockford University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,3,1,0.3333,,,,11,1,0.0909,3,1,0.3333,,,,,,,,,,17,3,14,0.1765,17,3,0.1765,False
+2025,67,Roosevelt University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,20,6,0.3,,,,39,11,0.2821,18,9,0.5,1,1,1.0,4,2,0.5,5,2,0.4,87,31,56,0.3563,77,26,0.3377,False
+2025,68,Saint Louis University (main campus),Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,10,6,0.6,,,,8,5,0.625,4,4,1.0,,,,1,1,1.0,3,2,0.6667,26,18,8,0.6923,22,15,0.6818,False
+2025,69,Saint Xavier University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,12,6,0.5,,,,29,8,0.2759,5,4,0.8,4,0,0.0,4,1,0.25,1,1,1.0,55,20,35,0.3636,46,18,0.3913,False
+2025,71,Southern Illinois University Carbondale,Illinois,IL,Illinois public,Public,Public,4-year / graduate,14,7,0.5,,,,40,10,0.25,11,5,0.4545,1,1,1.0,2,2,1.0,5,5,1.0,73,30,43,0.411,65,22,0.3385,False
+2025,72,Southern Illinois University Edwardsville,Illinois,IL,Illinois public,Public,Public,4-year / graduate,18,9,0.5,,,,23,8,0.3478,14,12,0.8571,1,0,0.0,2,2,1.0,12,10,0.8333,70,41,29,0.5857,55,29,0.5273,False
+2025,74,Trinity Christian College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,4,2,0.5,,,,6,2,0.3333,2,1,0.5,,,,,,,1,1,1.0,13,6,7,0.4615,12,5,0.4167,False
+2025,75,Trinity International University,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,1,0,0.0,,,,,,,,,,,,,1,0,1,0.0,1,0,0.0,True
+2025,77,University of Chicago,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,1,1,1.0,,,,5,4,0.8,6,4,0.6667,1,1,1.0,2,0,0.0,2,2,1.0,17,12,5,0.7059,12,9,0.75,False
+2025,78,University of Illinois Chicago,Illinois,IL,Illinois public,Public,Public,4-year / graduate,125,44,0.352,,,,155,51,0.329,103,44,0.4272,9,2,0.2222,28,7,0.25,61,38,0.623,481,186,295,0.3867,383,139,0.3629,False
+2025,79,University of Illinois Springfield,Illinois,IL,Illinois public,Public,Public,4-year / graduate,15,7,0.4667,,,,11,2,0.1818,15,7,0.4667,,,,12,5,0.4167,4,4,1.0,57,25,32,0.4386,41,16,0.3902,False
+2025,80,University of Illinois Urbana-Champaign,Illinois,IL,Illinois public,Public,Public,4-year / graduate,350,203,0.58,,,,440,240,0.5455,259,191,0.7375,25,14,0.56,66,58,0.8788,129,114,0.8837,1269,820,449,0.6462,1049,634,0.6044,False
+2025,81,University of Iowa,Outside Illinois,IA,Outside Illinois,Public,Public,4-year / graduate,77,44,0.5714,,,,74,39,0.527,58,42,0.7241,4,2,0.5,8,8,1.0,27,24,0.8889,248,159,89,0.6411,209,125,0.5981,False
+2025,83,University of Missouri-Columbia,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,39,24,0.6154,,,,54,24,0.4444,28,24,0.8571,3,0,0.0,18,14,0.7778,5,5,1.0,147,91,56,0.619,121,72,0.595,False
+2025,84,University of Missouri-St. Louis,Outside Illinois,MO,Outside Illinois,Public,Public,4-year / graduate,,,,,,,2,1,0.5,,,,,,,,,,,,,2,1,1,0.5,2,1,0.5,True
+2025,85,University of Notre Dame,Outside Illinois,IN,Outside Illinois,Private,Private nonprofit,4-year / graduate,46,29,0.6304,,,,45,29,0.6444,44,26,0.5909,5,4,0.8,12,9,0.75,15,14,0.9333,167,111,56,0.6647,135,84,0.6222,False
+2025,86,University of St. Francis,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,5,3,0.6,,,,11,5,0.4545,5,4,0.8,,,,,,,1,1,1.0,22,13,9,0.5909,21,12,0.5714,False
+2025,87,University of Wisconsin-M (Madison or Milwaukee),Outside Illinois,WI,Outside Illinois,Public,Public,4-year / graduate,47,42,0.8936,,,,49,36,0.7347,49,42,0.8571,3,1,0.3333,24,24,1.0,15,15,1.0,187,160,27,0.8556,145,120,0.8276,False
+2025,88,Washington University in St. Louis,Outside Illinois,MO,Outside Illinois,Private,Private nonprofit,4-year / graduate,2,1,0.5,,,,4,2,0.5,4,3,0.75,,,,,,,2,1,0.5,12,7,5,0.5833,10,6,0.6,False
+2025,90,Western Illinois University,Illinois,IL,Illinois public,Public,Public,4-year / graduate,8,4,0.5,,,,11,5,0.4545,5,5,1.0,,,,1,1,1.0,4,4,1.0,29,19,10,0.6552,24,14,0.5833,False
+2025,91,Western Michigan University,Outside Illinois,MI,Outside Illinois,Public,Public,4-year / graduate,14,4,0.2857,,,,7,2,0.2857,4,2,0.5,,,,2,2,1.0,1,1,1.0,28,11,17,0.3929,25,8,0.32,False
+2025,92,Wheaton College,Illinois,IL,Illinois private,Private,Private nonprofit,4-year / graduate,,,,,,,2,1,0.5,3,1,0.3333,,,,,,,1,1,1.0,6,3,3,0.5,5,2,0.4,True
