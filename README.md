@@ -1,5 +1,5 @@
 
-The Dashboard is live in py.cafe. The url is - https://py.cafe/app/msharifbd/illinois-cpa-exam-0
+The Dashboard is live in https://py.cafe/. The url is - https://py.cafe/app/msharifbd/illinois-cpa-exam-0
 
 
 
